@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 
 class AuthUser extends Authenticatable
@@ -28,4 +29,9 @@ class AuthUser extends Authenticatable
         'is_active' => 'boolean',
         'last_login_at' => 'datetime',
     ];
+
+    public function karyawan(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'karyawan_id');
+    }
 }

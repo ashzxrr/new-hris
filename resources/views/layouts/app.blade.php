@@ -103,6 +103,32 @@
                         </div>
                     @endif
 
+                    @can('kpi.akses')
+                        <div class="space-y-1 mb-6">
+                            <div class="px-3 py-2 text-[10px] font-semibold text-[#8BAFC4] uppercase tracking-wide">KPI</div>
+                            <a href="{{ route('kpi.index') }}"
+                                class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('kpi.index', 'kpi.nilai') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/><path d="M16 3h5v5"/><path d="m10 14 11-11"/><path d="M7 17h4"/></svg>
+                                <span>Penilaian</span>
+                            </a>
+                            @can('kpi.kelola')
+                                <a href="{{ route('kpi.review') }}"
+                                    class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('kpi.review*') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                                    <span>Review</span>
+                                    @if($kpiReviewCount > 0)
+                                        <span class="ml-auto rounded-full bg-[#EAF1F6] px-1.5 py-0.5 text-[10px] font-medium text-[#2F4156]">{{ $kpiReviewCount }}</span>
+                                    @endif
+                                </a>
+                                <a href="{{ route('kpi.periode.index') }}"
+                                    class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('kpi.periode.*') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 15 2 2 4-4"/></svg>
+                                    <span>Periode</span>
+                                </a>
+                            @endcan
+                        </div>
+                    @endcan
+
                     {{-- Absensi --}}
                     @if (in_array($role, ['admin', 'hrd', 'ga'], true))
                         <a href="{{ route('absensi.index') }}" 

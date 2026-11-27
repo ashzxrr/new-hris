@@ -5,6 +5,8 @@ namespace App\Models;
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
@@ -20,6 +22,21 @@ class User extends Authenticatable
     public function anggota()
     {
         return $this->hasMany(User::class, 'tl_id');
+    }
+
+    public function atasan(): BelongsTo
+    {
+        return $this->belongsTo(User::class, 'atasan_id');
+    }
+
+    public function bawahan(): HasMany
+    {
+        return $this->hasMany(User::class, 'atasan_id')->where('is_active', 1);
+    }
+
+    public function kpiTemplate(): BelongsTo
+    {
+        return $this->belongsTo(KpiTemplate::class, 'kpi_template_id');
     }
 
     protected $fillable = [

@@ -8,6 +8,9 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\IdCardController;
 use App\Http\Controllers\KaryawanBankController;
 use App\Http\Controllers\KaryawanController;
+use App\Http\Controllers\KpiController;
+use App\Http\Controllers\KpiPeriodController;
+use App\Http\Controllers\KpiReviewController;
 use App\Http\Controllers\PayrollController;
 use App\Http\Controllers\PkwtController;
 use App\Http\Controllers\SalaryConfigController;
@@ -31,6 +34,33 @@ Route::middleware('auth:admin')->group(function () {
     Route::get('/', fn () => redirect('/dashboard'));
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::post('/dashboard/sync', [DashboardController::class, 'sync'])->name('dashboard.sync');
+
+    Route::prefix('kpi')->name('kpi.')->middleware('can:kpi.akses')->group(function () {
+        Route::get('/', [KpiController::class, 'index'])->name('index');
+        Route::get('/penilaian/{period}/{karyawan}', [KpiController::class, 'nilai'])->name('nilai');
+        Route::get('/penilaian/{period}/{karyawan}/export', [KpiController::class, 'export'])->name('nilai.export');
+        Route::post('/penilaian/{period}/{karyawan}/simpan', [KpiController::class, 'simpan'])->name('nilai.simpan');
+        Route::post('/penilaian/{period}/{karyawan}/kirim', [KpiController::class, 'kirim'])->name('nilai.kirim');
+
+        Route::middleware('can:kpi.kelola')->group(function () {
+            Route::get('/review', [KpiReviewController::class, 'index'])->name('review');
+            Route::get('/review/export-rekap', [KpiReviewController::class, 'exportRekap'])->name('review.exportRekap');
+            Route::get('/review/{assessment}/export', [KpiReviewController::class, 'export'])->name('review.export');
+            Route::get('/review/{assessment}', [KpiReviewController::class, 'show'])->name('review.show');
+            Route::post('/review/{assessment}/finalize', [KpiReviewController::class, 'finalize'])->name('review.finalize');
+            Route::post('/review/{assessment}/return', [KpiReviewController::class, 'returnForRevision'])->name('review.return');
+        });
+
+        Route::prefix('periode')->name('periode.')->middleware('can:kpi.kelola')->group(function () {
+            Route::get('/', [KpiPeriodController::class, 'index'])->name('index');
+            Route::get('/create', [KpiPeriodController::class, 'create'])->name('create');
+            Route::post('/', [KpiPeriodController::class, 'store'])->name('store');
+            Route::get('/{period}/edit', [KpiPeriodController::class, 'edit'])->name('edit');
+            Route::put('/{period}', [KpiPeriodController::class, 'update'])->name('update');
+            Route::patch('/{period}/toggle', [KpiPeriodController::class, 'toggle'])->name('toggle');
+            Route::delete('/{period}', [KpiPeriodController::class, 'destroy'])->name('destroy');
+        });
+    });
 
     Route::get('/fingerprint-test', function () {
         $fp = app(FingerprintService::class);
