@@ -11,6 +11,7 @@ use App\Http\Controllers\KaryawanController;
 use App\Http\Controllers\KpiController;
 use App\Http\Controllers\KpiPeriodController;
 use App\Http\Controllers\KpiReviewController;
+use App\Http\Controllers\KpiAccountController;
 use App\Http\Controllers\PayrollController;
 use App\Http\Controllers\PkwtController;
 use App\Http\Controllers\SalaryConfigController;
@@ -29,9 +30,11 @@ Route::middleware('guest:admin')->group(function () {
     Route::post('/login', [AuthController::class, 'login']);
 });
 
-Route::middleware('auth:admin')->group(function () {
+Route::middleware(['auth:admin', 'restrict.penilai'])->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
-    Route::get('/', fn () => redirect('/dashboard'));
+    Route::get('/', fn () => auth('admin')->user()?->role === 'penilai'
+        ? redirect()->route('kpi.index')
+        : redirect('/dashboard'));
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::post('/dashboard/sync', [DashboardController::class, 'sync'])->name('dashboard.sync');
 
@@ -43,6 +46,14 @@ Route::middleware('auth:admin')->group(function () {
         Route::post('/penilaian/{period}/{karyawan}/kirim', [KpiController::class, 'kirim'])->name('nilai.kirim');
 
         Route::middleware('can:kpi.kelola')->group(function () {
+            Route::get('/akun', [KpiAccountController::class, 'index'])->name('akun');
+            Route::post('/akun/bulk', [KpiAccountController::class, 'bulkCreate'])->name('akun.bulk')->middleware('throttle:10,1');
+            Route::post('/akun/karyawan/{karyawan}/buat', [KpiAccountController::class, 'createForEmployee'])->name('akun.buat')->middleware('throttle:10,1');
+            Route::post('/akun/{akun}/reset', [KpiAccountController::class, 'resetPassword'])->name('akun.reset')->middleware('throttle:10,1');
+            Route::patch('/akun/{akun}/toggle', [KpiAccountController::class, 'toggle'])->name('akun.toggle');
+            Route::post('/akun/karyawan/{karyawan}/tautkan', [KpiAccountController::class, 'linkExisting'])->name('akun.tautkan');
+            Route::post('/akun/tanpa-karyawan', [KpiAccountController::class, 'createWithoutEmployee'])->name('akun.tanpa-karyawan')->middleware('throttle:10,1');
+            Route::get('/akun/download', [KpiAccountController::class, 'download'])->name('akun.download');
             Route::get('/review', [KpiReviewController::class, 'index'])->name('review');
             Route::get('/review/export-rekap', [KpiReviewController::class, 'exportRekap'])->name('review.exportRekap');
             Route::get('/review/{assessment}/export', [KpiReviewController::class, 'export'])->name('review.export');

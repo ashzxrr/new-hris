@@ -2,6 +2,7 @@
 
 use App\Http\Middleware\AuthenticateAdmin;
 use App\Http\Middleware\CheckRole;
+use App\Http\Middleware\RestrictPenilai;
 use App\Http\Middleware\VerifyAttendanceApiKey;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -19,6 +20,7 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->alias([
             'auth.admin' => AuthenticateAdmin::class,
             'role' => CheckRole::class,
+            'restrict.penilai' => RestrictPenilai::class,
             'attendance.apikey' => VerifyAttendanceApiKey::class,
         ]);
     })

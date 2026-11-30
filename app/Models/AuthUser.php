@@ -18,6 +18,7 @@ class AuthUser extends Authenticatable
         'password',
         'role',
         'is_active',
+        'karyawan_id',
     ];
 
     protected $hidden = [

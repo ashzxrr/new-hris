@@ -182,6 +182,7 @@
                     <option value="hrd">HRD</option>
                     <option value="payroll">Payroll</option>
                     <option value="ga">GA</option>
+                    <option value="penilai">Penilai</option>
                 </select>
             </div>
             <div class="flex gap-3 justify-end">
@@ -220,6 +221,7 @@
                     <option value="hrd">HRD</option>
                     <option value="payroll">Payroll</option>
                     <option value="ga">GA</option>
+                    <option value="penilai">Penilai</option>
                 </select>
             </div>
             <div class="flex gap-3 justify-end">

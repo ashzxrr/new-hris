@@ -33,7 +33,7 @@ class AppServiceProvider extends ServiceProvider
             && in_array($akun->role, $rolesPengelolaKpi, true));
 
         Gate::define('kpi.akses', function ($akun) use ($rolesPengelolaKpi): bool {
-            if (! $akun instanceof AuthUser) {
+            if (! $akun instanceof AuthUser || ! $akun->is_active) {
                 return false;
             }
 
@@ -41,15 +41,27 @@ class AppServiceProvider extends ServiceProvider
                 return true;
             }
 
+            if ($akun->role !== 'penilai') {
+                return false;
+            }
+
+            if ($akun->karyawan_id !== null) {
+                $linkedSupervisor = User::query()
+                    ->whereKey($akun->karyawan_id)
+                    ->where('is_active', 1)
+                    ->exists();
+
+                return $linkedSupervisor && User::query()
+                    ->where('is_active', 1)
+                    ->where('atasan_id', $akun->karyawan_id)
+                    ->whereColumn('id', '<>', 'atasan_id')
+                    ->exists();
+            }
+
             return User::query()
                 ->where('is_active', 1)
-                ->where(function ($query) use ($akun) {
-                    if ($akun->karyawan_id !== null) {
-                        $query->where('atasan_id', $akun->karyawan_id);
-                    }
-
-                    $query->orWhere('atasan_auth_id', $akun->getKey());
-                })
+                ->where('atasan_auth_id', $akun->getKey())
+                ->whereColumn('id', '<>', 'atasan_id')
                 ->exists();
         });
 

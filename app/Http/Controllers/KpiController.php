@@ -329,10 +329,14 @@ class KpiController extends Controller
         if (! $semuaKaryawan) {
             $query->where(function (Builder $builder) use ($akun) {
                 if ($akun->karyawan_id !== null) {
-                    $builder->where('u.atasan_id', $akun->karyawan_id);
+                    $builder->where(function ($linked) use ($akun) {
+                        $linked->where('u.atasan_id', $akun->karyawan_id)
+                            ->whereColumn('u.id', '<>', 'u.atasan_id');
+                    });
                 }
 
-                $builder->orWhere('u.atasan_auth_id', $akun->getKey());
+                $builder->orWhere('u.atasan_auth_id', $akun->getKey())
+                    ->whereColumn('u.id', '<>', 'u.atasan_id');
             });
         }
 
@@ -346,10 +350,16 @@ class KpiController extends Controller
             ->where('is_active', 1)
             ->where(function ($query) use ($akun) {
                 if ($akun->karyawan_id !== null) {
-                    $query->where('atasan_id', $akun->karyawan_id);
+                    $query->where(function ($linked) use ($akun) {
+                        $linked->where('atasan_id', $akun->karyawan_id)
+                            ->whereColumn('id', '<>', 'atasan_id');
+                    });
                 }
 
-                $query->orWhere('atasan_auth_id', $akun->getKey());
+                $query->orWhere(function ($linkedAuth) use ($akun) {
+                    $linkedAuth->where('atasan_auth_id', $akun->getKey())
+                        ->whereColumn('id', '<>', 'atasan_id');
+                });
             })
             ->exists();
     }

@@ -24,7 +24,7 @@ class SettingController extends Controller
             'name'     => 'required|string|max:100',
             'username' => 'required|string|max:50|unique:auth_users,username',
             'password' => 'required|string|min:6',
-            'role'     => 'required|in:admin,hrd,payroll,ga',
+            'role'     => 'required|in:admin,hrd,payroll,ga,penilai',
         ]);
 
         AuthUser::create([
@@ -45,7 +45,7 @@ class SettingController extends Controller
         $request->validate([
             'name'     => 'required|string|max:100',
             'username' => 'required|string|max:50|unique:auth_users,username,' . $id,
-            'role'     => 'required|in:admin,hrd,payroll,ga',
+            'role'     => 'required|in:admin,hrd,payroll,ga,penilai',
             'password' => 'nullable|string|min:6',
         ]);
 

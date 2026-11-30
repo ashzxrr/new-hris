@@ -23,12 +23,15 @@ class AuthController extends Controller
         $credentials = [
             'username' => $request->username,
             'password' => $request->password,
+            'is_active' => 1,
         ];
 
         if (Auth::guard('admin')->attempt($credentials, $request->boolean('remember'))) {
             $request->session()->regenerate();
-            Auth::guard('admin')->user()->update(['last_login_at' => now()]);
-            return redirect()->intended(route('dashboard'));
+            $user = Auth::guard('admin')->user();
+            $user->update(['last_login_at' => now()]);
+
+            return redirect()->intended($user->role === 'penilai' ? route('kpi.index') : route('dashboard'));
         }
 
         return back()->withErrors([

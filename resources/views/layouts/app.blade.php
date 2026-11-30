@@ -45,11 +45,13 @@
                     <div class="px-3 py-2 text-[10px] font-semibold text-[#8BAFC4] uppercase tracking-wide">Main</div>
                     
                     {{-- Dashboard --}}
+                    @if ($role !== 'penilai')
                     <a href="{{ route('dashboard') }}" 
                         class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('dashboard') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
                         <span>Dashboard</span>
                     </a>
+                    @endif
 
                     {{-- Karyawan Section --}}
                     @if ($role && in_array($role, ['admin', 'hrd', 'payroll', 'ga'], true))
@@ -119,6 +121,11 @@
                                     @if($kpiReviewCount > 0)
                                         <span class="ml-auto rounded-full bg-[#EAF1F6] px-1.5 py-0.5 text-[10px] font-medium text-[#2F4156]">{{ $kpiReviewCount }}</span>
                                     @endif
+                                </a>
+                                <a href="{{ route('kpi.akun') }}"
+                                    class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('kpi.akun*') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                    <span>Akun Penilai</span>
                                 </a>
                                 <a href="{{ route('kpi.periode.index') }}"
                                     class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('kpi.periode.*') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
