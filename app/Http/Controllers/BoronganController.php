@@ -941,6 +941,7 @@ class BoronganController extends Controller
                     'gpu rendaman' => 'gpu rendaman',
                     'gpu normal' => 'gpu normal',
                     'gpu melengkung' => 'gpu melengkung',
+                    'gpu retak' => 'gpu retak',
                     'gpu kerin' => 'gpu rendaman',
                     'gpu kerin gpu rendaman' => 'gpu rendaman',
                     'gpu kerin gpu normal' => 'gpu normal',
@@ -988,6 +989,8 @@ class BoronganController extends Controller
                         $categoryColumns['gpu rendaman'] = $c;
                     } elseif (str_contains($headerKey, 'gpu') && str_contains($headerKey, 'melengkung')) {
                         $categoryColumns['gpu melengkung'] = $c;
+                    } elseif (str_contains($headerKey, 'gpu') && str_contains($headerKey, 'retak')) {
+                        $categoryColumns['gpu retak'] = $c;
                     } elseif (str_contains($headerKey, 'gpu') && str_contains($headerKey, 'normal')) {
                         $categoryColumns['gpu normal'] = $c;
                     }
@@ -1052,13 +1055,16 @@ class BoronganController extends Controller
                         foreach ($file1Row['categories_gram'] as $catName => $gram) {
                             $rateKey = strtoupper(str_replace(' ', '_', $catName));
                             $upahKategori = ($rateMap[$rateKey] ?? 0) * $gram;
+                            $namaKategori = $catName === 'gpu retak'
+                                ? 'GPU Retak'
+                                : ucwords(str_replace('_', ' ', $catName));
 
                             $parsedDataSheet[] = [
                                 'pin' => $user->pin ?? null,
                                 'nip' => $nip,
                                 'nama' => $file1Row['nama'] ?? $nip,
                                 'tanggal' => $tanggalFinal,
-                                'kategori' => ucwords(str_replace('_', ' ', $catName)),
+                                'kategori' => $namaKategori,
                                 'berat_gram' => $gram,
                                 'upah_sistem' => $upahKategori,
                                 'upah_file' => 0,

@@ -97,16 +97,32 @@ class SalaryConfigController extends Controller
         DB::transaction(function () use ($employees, $validatedEntries, $createdBy): void {
             foreach ($employees as $employee) {
                 $entry = $validatedEntries[$employee->id];
-                $config = SalaryConfig::create([
-                    'pin' => $employee->pin,
-                    'nip' => $employee->nip,
-                    'nama' => $employee->nama,
-                    'kategori_gaji' => 'harian',
-                    'nominal' => $entry['nominal'],
-                    'berlaku_dari' => $entry['berlaku_dari'],
-                    'keterangan' => $entry['keterangan'] ?? null,
-                    'created_by' => $createdBy,
-                ]);
+                $config = SalaryConfig::query()
+                    ->where('pin', $employee->pin)
+                    ->where('kategori_gaji', 'harian')
+                    ->whereDate('berlaku_dari', $entry['berlaku_dari'])
+                    ->orderByDesc('id')
+                    ->first();
+
+                if ($config) {
+                    $config->fill([
+                        'nip' => $employee->nip,
+                        'nama' => $employee->nama,
+                        'nominal' => $entry['nominal'],
+                        'keterangan' => $entry['keterangan'] ?? null,
+                    ])->save();
+                } else {
+                    $config = SalaryConfig::create([
+                        'pin' => $employee->pin,
+                        'nip' => $employee->nip,
+                        'nama' => $employee->nama,
+                        'kategori_gaji' => 'harian',
+                        'nominal' => $entry['nominal'],
+                        'berlaku_dari' => $entry['berlaku_dari'],
+                        'keterangan' => $entry['keterangan'] ?? null,
+                        'created_by' => $createdBy,
+                    ]);
+                }
 
                 $employee->salary_config_id = $config->id;
                 $employee->save();
@@ -115,6 +131,6 @@ class SalaryConfigController extends Controller
 
         return redirect()
             ->route('payroll.salary-config.index', $request->query())
-            ->with('success', 'Tarif gaji harian berhasil disimpan dan riwayat sebelumnya tetap tersimpan.');
+            ->with('success', 'Tarif gaji harian berhasil disimpan atau diperbarui; riwayat tanggal berlaku lainnya tetap tersimpan.');
     }
 }

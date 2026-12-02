@@ -88,6 +88,15 @@ class MouldingRatesSeeder extends Seeder
                 'created_at' => $now,
                 'updated_at' => $now,
             ],
+            [
+                'kode_kategori' => 'GPU_RETAK',
+                'nama_kategori' => 'GPU Retak',
+                'jenis' => 'moulding',
+                'rate_per_gram' => 190,
+                'berlaku_dari' => '2026-11-01',
+                'created_at' => $now,
+                'updated_at' => $now,
+            ],
         ]);
     }
 }

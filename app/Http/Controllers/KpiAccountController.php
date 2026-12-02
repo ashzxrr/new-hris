@@ -117,7 +117,7 @@ class KpiAccountController extends Controller
 
                 $base = trim((string) ($employee->nip ?: $employee->pin ?: $employee->nama));
                 $username = PenilaiAccountService::generateUsername($base, fn ($candidate) => AuthUser::query()->where('username', $candidate)->exists());
-                $password = PenilaiAccountService::generatePassword(8);
+                $password = PenilaiAccountService::defaultPassword();
 
                 AuthUser::create([
                     'name' => $employee->nama,
@@ -156,7 +156,7 @@ class KpiAccountController extends Controller
             throw ValidationException::withMessages(['karyawan' => 'Karyawan ini sudah memiliki akun.']);
         }
 
-        $password = PenilaiAccountService::generatePassword(8);
+        $password = PenilaiAccountService::defaultPassword();
         $base = trim((string) ($karyawan->nip ?: $karyawan->pin ?: $karyawan->nama));
         $username = PenilaiAccountService::generateUsername($base, fn ($candidate) => AuthUser::query()->where('username', $candidate)->exists());
 
@@ -190,7 +190,7 @@ class KpiAccountController extends Controller
             abort(403, 'Halaman ini hanya dapat mereset akun penilai.');
         }
 
-        $password = PenilaiAccountService::generatePassword(8);
+        $password = PenilaiAccountService::defaultPassword();
         $akun->update(['password' => Hash::make($password)]);
         $this->logAction('reset password akun penilai', $akun->karyawan_id, $akun->username);
 
@@ -243,7 +243,7 @@ class KpiAccountController extends Controller
             'username' => 'required|string|max:50|unique:auth_users,username',
         ]);
 
-        $password = PenilaiAccountService::generatePassword(8);
+        $password = PenilaiAccountService::defaultPassword();
         $akun = AuthUser::create([
             'name' => $request->name,
             'username' => $request->username,

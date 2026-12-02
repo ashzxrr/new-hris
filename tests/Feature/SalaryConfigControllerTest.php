@@ -155,6 +155,58 @@ class SalaryConfigControllerTest extends TestCase
         $this->assertNotNull($secondEmployee->fresh()->salary_config_id);
     }
 
+    public function test_existing_daily_wage_for_the_same_effective_date_is_updated_without_creating_a_duplicate(): void
+    {
+        $admin = $this->createAdmin('payroll');
+        $employee = $this->createEmployee('251', 'NIP-251', 'Karyawan Tarif', 'Produksi');
+
+        $oldConfig = SalaryConfig::create([
+            'pin' => $employee->pin,
+            'nip' => $employee->nip,
+            'nama' => $employee->nama,
+            'kategori_gaji' => 'harian',
+            'nominal' => 100000,
+            'berlaku_dari' => '2025-01-01',
+            'created_by' => $admin->id,
+        ]);
+        $existingNewConfig = SalaryConfig::create([
+            'pin' => $employee->pin,
+            'nip' => $employee->nip,
+            'nama' => $employee->nama,
+            'kategori_gaji' => 'harian',
+            'nominal' => 150000,
+            'berlaku_dari' => '2026-07-01',
+            'keterangan' => 'Tarif lama',
+            'created_by' => $admin->id,
+        ]);
+        $employee->salary_config_id = $oldConfig->id;
+        $employee->save();
+
+        $response = $this->actingAs($admin, 'admin')->post(route('payroll.salary-config.store'), [
+            'employee_ids' => [$employee->id],
+            'entries' => [
+                $employee->id => [
+                    'nominal' => 175000,
+                    'berlaku_dari' => '2026-07-01',
+                    'keterangan' => 'Tarif diperbarui',
+                ],
+            ],
+        ]);
+
+        $response->assertRedirect(route('payroll.salary-config.index'));
+        $this->assertDatabaseCount('salary_configs', 2);
+        $this->assertDatabaseHas('salary_configs', [
+            'id' => $oldConfig->id,
+            'nominal' => 100000,
+        ]);
+        $this->assertDatabaseHas('salary_configs', [
+            'id' => $existingNewConfig->id,
+            'nominal' => 175000,
+            'keterangan' => 'Tarif diperbarui',
+        ]);
+        $this->assertSame($existingNewConfig->id, $employee->fresh()->salary_config_id);
+    }
+
     public function test_invalid_wages_and_ineligible_employees_are_rejected(): void
     {
         $admin = $this->createAdmin('payroll');

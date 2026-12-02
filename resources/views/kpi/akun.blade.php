@@ -81,7 +81,7 @@
                                     <form method="POST" action="{{ route('kpi.akun.tautkan', $employee) }}" class="flex gap-1">@csrf<select name="auth_user_id" required class="min-w-[180px]"><option value="">Pilih akun</option>@foreach($availableAccounts as $existing)<option value="{{ $existing->id }}">{{ $existing->name }} ({{ $existing->username }}, {{ $existing->role }})</option>@endforeach</select><button class="pbtn pbtn-secondary pbtn-sm">Tautkan</button></form>
                                 @endif
                             @elseif($akun->role === 'penilai')
-                                <form method="POST" action="{{ route('kpi.akun.reset', $akun) }}" onsubmit="return confirm('Reset password akun ini?')">@csrf<button class="pbtn pbtn-secondary pbtn-sm">Reset Password</button></form>
+                                <form method="POST" action="{{ route('kpi.akun.reset', $akun) }}" onsubmit="return confirm('Reset password akun ini menjadi waj123?')">@csrf<button class="pbtn pbtn-secondary pbtn-sm">Reset Password</button></form>
                                 <form method="POST" action="{{ route('kpi.akun.toggle', $akun) }}">@csrf @method('PATCH')<button class="pbtn pbtn-secondary pbtn-sm" onclick="return confirm('{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }} akun ini?')">{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }}</button></form>
                             @endif
                         </div>
@@ -105,7 +105,7 @@
         </form>
         <div class="overflow-x-auto"><table class="hris-table w-full"><thead><tr><th>Nama</th><th>Username</th><th>Status</th><th>Aksi</th></tr></thead><tbody>
         @forelse($tanpaKaryawan as $akun)
-            <tr><td>{{ $akun->name }}</td><td>{{ $akun->username }}</td><td><span class="badge {{ $akun->is_active ? 'badge-success' : 'badge-danger' }}">{{ $akun->is_active ? 'Aktif' : 'Nonaktif' }}</span></td><td><div class="flex gap-2"><form method="POST" action="{{ route('kpi.akun.reset', $akun) }}">@csrf<button class="pbtn pbtn-secondary pbtn-sm">Reset Password</button></form><form method="POST" action="{{ route('kpi.akun.toggle', $akun) }}">@csrf @method('PATCH')<button class="pbtn pbtn-secondary pbtn-sm">{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }}</button></form></div></td></tr>
+            <tr><td>{{ $akun->name }}</td><td>{{ $akun->username }}</td><td><span class="badge {{ $akun->is_active ? 'badge-success' : 'badge-danger' }}">{{ $akun->is_active ? 'Aktif' : 'Nonaktif' }}</span></td><td><div class="flex gap-2"><form method="POST" action="{{ route('kpi.akun.reset', $akun) }}" onsubmit="return confirm('Reset password akun ini menjadi waj123?')">@csrf<button class="pbtn pbtn-secondary pbtn-sm">Reset Password</button></form><form method="POST" action="{{ route('kpi.akun.toggle', $akun) }}">@csrf @method('PATCH')<button class="pbtn pbtn-secondary pbtn-sm" onclick="return confirm('{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }} akun ini?')">{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }}</button></form></div></td></tr>
         @empty
             <tr><td colspan="4" class="text-center text-slate-500 py-6">Belum ada akun penilai tanpa data karyawan.</td></tr>
         @endforelse

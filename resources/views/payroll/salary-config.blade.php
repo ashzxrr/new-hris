@@ -6,7 +6,7 @@
         <div>
             <p class="text-sm font-semibold uppercase tracking-wide text-[#567C8D]">Payroll</p>
             <h1 class="text-2xl font-semibold text-[#2F4156]">Atur Gaji Harian</h1>
-            <p class="mt-1 text-sm text-slate-500">Tetapkan tarif dan tanggal berlakunya per karyawan. Tarif baru disimpan sebagai riwayat.</p>
+            <p class="mt-1 text-sm text-slate-500">Tetapkan tarif per karyawan. Mengisi tanggal berlaku yang sudah ada akan memperbarui tarif tersebut; tanggal baru membuat riwayat tarif.</p>
         </div>
     </div>
 
