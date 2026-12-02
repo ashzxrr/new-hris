@@ -397,7 +397,7 @@
                                 `;
                             };
 
-                            if (detail.in && detail.in.is_mobile_app) {
+                            if (detail.in && (detail.in.photo_url || detail.in.is_mobile_app)) {
                                 photoSections.push(renderPhotoCard('Foto Absen Masuk', detail.in, false));
                             } else if (detail.in && !detail.in.is_mobile_app) {
                                 photoSections.push(`
@@ -408,7 +408,7 @@
                                 `);
                             }
 
-                            if (detail.out && detail.out.is_mobile_app) {
+                            if (detail.out && (detail.out.photo_url || detail.out.is_mobile_app)) {
                                 photoSections.push(renderPhotoCard('Foto Absen Pulang', detail.out, true));
                             } else if (detail.out && !detail.out.is_mobile_app) {
                                 photoSections.push(`
