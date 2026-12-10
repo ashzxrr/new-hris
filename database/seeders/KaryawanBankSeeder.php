@@ -43,7 +43,7 @@ class KaryawanBankSeeder extends Seeder
             if (! $nip) {
                 continue;
             }
-
+            
             $no_rekening = isset($data[1]) ? trim($data[1]) : null;
             $nama_bank = isset($data[2]) ? trim($data[2]) : null;
             $email = isset($data[3]) ? trim($data[3]) : null;

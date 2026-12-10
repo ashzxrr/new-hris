@@ -1,0 +1,2944 @@
+{
+ "versi": 1,
+ "sumber": [
+  "Laporan_Sinkronisasi_Final (2).xlsx",
+  "Daftar_Atasan (1).xlsx"
+ ],
+ "struktur": [
+  {
+   "id": 98,
+   "nip": "LMG-2024-1005",
+   "nama": "M. GAUNG SIDIQ ALFAINI",
+   "tl_nip": "LMG-2024-1005",
+   "atasan_nip": "LMG-2020-105",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 477,
+   "nip": "LMG-2025-206",
+   "nama": "HERNI PURWANINGSIS",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 2,
+   "nip": "LMG-2015-003",
+   "nama": "ST. NUR FAROKAH",
+   "tl_nip": "LMG-2015-003",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 22,
+   "nip": "LMG-2018-039",
+   "nama": "MUHAMMAD REGATANA",
+   "tl_nip": "LMG-2018-039",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 30,
+   "nip": "LMG-2019-064",
+   "nama": "DENIKO FERGIAN R",
+   "tl_nip": "LMG-2019-064",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 32,
+   "nip": "LMG-2019-069",
+   "nama": "INDAH PERMATA SARI",
+   "tl_nip": "LMG-2019-069",
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 109,
+   "nip": "LMG-2017-035",
+   "nama": "RULIATUL FIDIAH",
+   "tl_nip": "LMG-2017-035",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 582,
+   "nip": "LMG-2025-385",
+   "nama": "NAZILATUR RAHMA",
+   "tl_nip": "LMG-2019-069",
+   "atasan_nip": "LMG-2019-069",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 49,
+   "nip": "LMG-2021-134",
+   "nama": "AGUS KURNIAWAN",
+   "tl_nip": "LMG-2018-039",
+   "atasan_nip": "LMG-2018-039",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 173,
+   "nip": "LMG-2018-054",
+   "nama": "KHALAWATUL IMAH",
+   "tl_nip": "LMG-2019-064",
+   "atasan_nip": "LMG-2019-064",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 207,
+   "nip": "LMG-2023-623",
+   "nama": "ASMAIYA",
+   "tl_nip": "LMG-2017-035",
+   "atasan_nip": "LMG-2017-035",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 241,
+   "nip": "LMG-2024-1065",
+   "nama": "EMANUAL ARVIT AFRIZA",
+   "tl_nip": "LMG-2015-003",
+   "atasan_nip": "LMG-2015-003",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 293,
+   "nip": "LMG-2024-224",
+   "nama": "AGUNG HERMANSAH",
+   "tl_nip": "LMG-2015-015",
+   "atasan_nip": "LMG-2015-015",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 15,
+   "nip": "LMG-2017-023",
+   "nama": "EVI ANA",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 171,
+   "nip": "LMG-2023-537",
+   "nama": "MUKAMAD KURNIAWAN",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 172,
+   "nip": "LMG-2023-547",
+   "nama": "ATMA DWI YULIKUSTANTI",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 455,
+   "nip": "LMG-2025-165",
+   "nama": "ZALFA DION ALIYAH",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1079,
+   "nip": "LMG-2026-1043",
+   "nama": "RAHMA REGITA CAHAYA PRAMESTI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1082,
+   "nip": "LMG-2026-1042",
+   "nama": "LENA APRILIA SUSANTI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1085,
+   "nip": "LMG-2026-1046",
+   "nama": "RIKA AMALIA PUTRI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1088,
+   "nip": "LMG-2026-1049",
+   "nama": "AMELIA TRI CAHYANI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 62,
+   "nip": "LMG-2022-387",
+   "nama": "FEBRIANTI",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 79,
+   "nip": "LMG-2025-744",
+   "nama": "ANISA RIZQI MARZUQOH",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 132,
+   "nip": "LMG-2023-772",
+   "nama": "ANISA INDAH PERMATA S",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 164,
+   "nip": "LMG-2023-530",
+   "nama": "SUTIKA",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 271,
+   "nip": "LMG-2024-151",
+   "nama": "ENDANG SETIYOWATI",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1065,
+   "nip": "LMG-2026-1025",
+   "nama": "NAILATUL HIKMAH",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1093,
+   "nip": "LMG-2026-1055",
+   "nama": "VEGA JULIANTI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1094,
+   "nip": "LMG-2026-1056",
+   "nama": "WIDIYA SHORIKHUL MASYRIFAH",
+   "tl_nip": "LMG-2019-069",
+   "atasan_nip": "LMG-2019-069",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 662,
+   "nip": "LMG-2025-526",
+   "nama": "MUTIARA TSANIA SALSABILA",
+   "tl_nip": "LMG-2019-069",
+   "atasan_nip": "LMG-2019-069",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 179,
+   "nip": "LMG-2024-153",
+   "nama": "LUSI FEBIYANTI NUR S",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2017-028",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 812,
+   "nip": "LMG-2025-675",
+   "nama": "AZIZAH ADIYA YULIYA SARI",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 859,
+   "nip": "LMG-2025-795",
+   "nama": "RISKA AMELLIA ZAELANTY",
+   "tl_nip": "LMG-2024-153",
+   "atasan_nip": "LMG-2024-153",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 128,
+   "nip": "LMG-2025-738",
+   "nama": "RIA SETYO WATI",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 187,
+   "nip": "LMG-2024-229",
+   "nama": "SYAF'ATUN MUAWANAH",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1033,
+   "nip": "LMG-2026-992",
+   "nama": "RISKA AULIA SOLKHATIN",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 47,
+   "nip": "LMG-2021-129",
+   "nama": "NU'MAN WA'D PRAWIRO N.",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 51,
+   "nip": "LMG-2021-138",
+   "nama": "ROBBY ENDHY GABRIELEO",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 57,
+   "nip": "LMG-2022-306",
+   "nama": "MUHAMMAD TAMAMUR RIDWAN",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2016-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 66,
+   "nip": "LMG-2022-181",
+   "nama": "AHMAD FUADDIN THOHARI",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 70,
+   "nip": "LMG-2022-314",
+   "nama": "ISHAQ ",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 71,
+   "nip": "LMG-2022-358",
+   "nama": "TSALIS AKMALUDIN NI'AM",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2016-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 74,
+   "nip": "LMG-2022-436",
+   "nama": "NUR ALIM ZAINURI",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2016-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 77,
+   "nip": "LMG-2022-510",
+   "nama": "ALI MASKAN ,MUSA",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 113,
+   "nip": "LMG-2021-139",
+   "nama": "AHMAD NURUL IZZUDDIN",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 124,
+   "nip": "LMG-2023-649",
+   "nama": "MOH. FIRDAN ADDY M.",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 127,
+   "nip": "LMG-2023-707",
+   "nama": "MUHAMMAD CHAKIMUN ALIM",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 129,
+   "nip": "LMG-2023-731",
+   "nama": "MAINDRA ANDRI PRANATA",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 130,
+   "nip": "LMG-2023-756",
+   "nama": "M. ZAINUL MU'ARIF",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 133,
+   "nip": "LMG-2023-773",
+   "nama": "FAHMI MAULANA",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 141,
+   "nip": "LMG-2024-243",
+   "nama": "AHMAD NUR SHOLIHUDIN D",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 339,
+   "nip": "LMG-2025-256",
+   "nama": "NALINDRA ADITYA SAPUTRA",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 493,
+   "nip": "LMG-2025-314",
+   "nama": "DIKI ARNANDO PRASTIO",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 551,
+   "nip": "LMG-2025-312",
+   "nama": "M ALIYUDIN SYAH",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 583,
+   "nip": "LMG-2025-338",
+   "nama": "BAYU DUWIYUL ANGGARA",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 588,
+   "nip": "LMG-2025-376",
+   "nama": "REVALDI DWI PRASETYO",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 619,
+   "nip": "LMG-2025-399",
+   "nama": "Abdul manan",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 648,
+   "nip": "LMG-2025-514",
+   "nama": "AHMAD NUR FITRIANTO",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 780,
+   "nip": "LMG-2025-684",
+   "nama": "AZIZ ROZAKI",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 801,
+   "nip": "LMG-2025-697",
+   "nama": "YAN DEFIT A'AN SYAIFULLAH",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 844,
+   "nip": "LMG-2025-822",
+   "nama": "NICO THOMAS",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 856,
+   "nip": "LMG-2025-807",
+   "nama": "NADIAH DEWI L",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 889,
+   "nip": "LMG-2025-832",
+   "nama": "SURUR ROBBANI",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 912,
+   "nip": "LMG-2026-874",
+   "nama": "CINTHYA CLAUDHYA S",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 937,
+   "nip": "LMG-2026-889",
+   "nama": "SANTI APRILIA",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 946,
+   "nip": "LMG-2026-902",
+   "nama": "SHINTA MAYANG SARI",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 951,
+   "nip": "LMG-2026-904",
+   "nama": "WULANDARI",
+   "tl_nip": "LMG-2022-436",
+   "atasan_nip": "LMG-2022-436",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 975,
+   "nip": "LMG-2026-932",
+   "nama": "AIDA NURUL FATIHAH",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 979,
+   "nip": "LMG-2026-936",
+   "nama": "AYU KHOFIFA",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 994,
+   "nip": "LMG-2026-952",
+   "nama": "Ratna Nurjanah",
+   "tl_nip": "LMG-2022-306",
+   "atasan_nip": "LMG-2022-306",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1014,
+   "nip": "LMG-2026-972",
+   "nama": "LIA WAHYU NINGTYAS",
+   "tl_nip": "LMG-2022-358",
+   "atasan_nip": "LMG-2022-358",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1027,
+   "nip": "LMG-2026-986",
+   "nama": "VELISA FITRI AYU AYU HARIANK",
+   "tl_nip": "LMG-2021-139",
+   "atasan_nip": "LMG-2021-139",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 360,
+   "nip": "LMG-2025-030",
+   "nama": "MARGARETHA BICI",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1080,
+   "nip": "LMG-2026-1040",
+   "nama": "Inezza Afrilia Kartini",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 624,
+   "nip": "LMG-2025-475",
+   "nama": "Winda nurhidayah",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 628,
+   "nip": "LMG-2025-474",
+   "nama": "ANA AZZARINDE MU'DZIROH",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 634,
+   "nip": "LMG-2025-496",
+   "nama": "Helmi rahmandhika",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 808,
+   "nip": "LMG-2025-527",
+   "nama": "VARIZA IMANDA HERLAMBANG",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 677,
+   "nip": "LMG-2025-554",
+   "nama": "RADIT DWI SAPUTRA",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1016,
+   "nip": "LMG-2026-974",
+   "nama": "MOCH. KUSRONI WIJAYA",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1064,
+   "nip": "LMG-2026-1026",
+   "nama": "ACHMAD NURASEL F",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2024-1003",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1,
+   "nip": "LMG-2015-001",
+   "nama": "ANIK",
+   "tl_nip": "LMG-2015-001",
+   "atasan_nip": "LMG-2020-105",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 40,
+   "nip": "LMG-2020-105",
+   "nama": "CANKISWAN",
+   "tl_nip": "LMG-2020-105",
+   "atasan_nip": "LMG-2024-1003",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 58,
+   "nip": "LMG-2022-519",
+   "nama": "ETIKA AINUR ROHMAH",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2024-1003",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 656,
+   "nip": "LMG-2025-517",
+   "nama": "M IRFAN",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 27,
+   "nip": "LMG-2018-049",
+   "nama": "ANAS JA'FAR",
+   "tl_nip": "LMG-2018-049",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 96,
+   "nip": "LMG-2024-865",
+   "nama": "BAYU EKO SULKAKSONO",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2026-1050",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 101,
+   "nip": "LMG-2024-880",
+   "nama": "FARDHIND LUTHFI A.",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2026-1050",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 105,
+   "nip": "LMG-2024-1004",
+   "nama": "DESSY KAWATY",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 201,
+   "nip": "LMG-2024-329",
+   "nama": "FABIAN ETMON",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2026-1050",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 3,
+   "nip": "LMG-2015-005",
+   "nama": "SRI UTAMI",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 8,
+   "nip": "LMG-2015-015",
+   "nama": "KARYAWATI",
+   "tl_nip": "LMG-2015-015",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 11,
+   "nip": "LMG-2016-019",
+   "nama": "TUTIK",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2024-1003",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 17,
+   "nip": "LMG-2017-030",
+   "nama": "SUWANTO",
+   "tl_nip": "LMG-2017-030",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 25,
+   "nip": "LMG-2018-047",
+   "nama": "FHILIS SULESTARI",
+   "tl_nip": "LMG-2018-047",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 34,
+   "nip": "LMG-2019-077",
+   "nama": "WAHYU SURODO",
+   "tl_nip": "LMG-2019-077",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 116,
+   "nip": "LMG-2022-454",
+   "nama": "YUNI INDARWATI",
+   "tl_nip": "LMG-2022-454",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 119,
+   "nip": "LMG-2023-016",
+   "nama": "ZUSITA ARDHIA INDRAYANI",
+   "tl_nip": "LMG-2023-016",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 213,
+   "nip": "LMG-2026-1029",
+   "nama": "AINUL YAKIN",
+   "tl_nip": "LMG-2023-016",
+   "atasan_nip": "LMG-2023-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 519,
+   "nip": "LMG-2025-365",
+   "nama": "KHOIRUL ABIDIN",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2024-1003",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 758,
+   "nip": "LMG-2025-646",
+   "nama": "HENIK PURWANTI",
+   "tl_nip": "LMG-2022-454",
+   "atasan_nip": "LMG-2022-454",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 637,
+   "nip": "LMG-2025-497",
+   "nama": "Faiz naufal muafa",
+   "tl_nip": "LMG-2025-068",
+   "atasan_nip": "LMG-2025-068",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 638,
+   "nip": "LMG-2025-490",
+   "nama": "MOH ALDHY FIRMANSYAH",
+   "tl_nip": "LMG-2025-068",
+   "atasan_nip": "LMG-2025-068",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 843,
+   "nip": "LMG-2025-778",
+   "nama": "DIMAS ARDIANSYAH",
+   "tl_nip": "LMG-2025-068",
+   "atasan_nip": "LMG-2025-068",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 35,
+   "nip": "LMG-2019-079",
+   "nama": "UMARIYAH",
+   "tl_nip": "LMG-2023-016",
+   "atasan_nip": "LMG-2023-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 221,
+   "nip": "LMG-2024-915",
+   "nama": "NITA NURUL AINI",
+   "tl_nip": "LMG-2018-047",
+   "atasan_nip": "LMG-2018-047",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 134,
+   "nip": "LMG-2023-775",
+   "nama": "M. JAMALUDDIN SAPUTRA",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 19,
+   "nip": "LMG-2017-034",
+   "nama": "SUWANI",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 532,
+   "nip": "LMG-2025-347",
+   "nama": "M FARID AMIRUDIN",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 534,
+   "nip": "LMG-2025-429",
+   "nama": "SINTA FITRIYAH",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 785,
+   "nip": "LMG-2025-623",
+   "nama": "NUR AZIZAH",
+   "tl_nip": "LMG-2015-005",
+   "atasan_nip": "LMG-2015-005",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 625,
+   "nip": "LMG-2025-499",
+   "nama": "SAFA'ATI ARODNA ROHMANA",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 89,
+   "nip": "LMG-2025-745",
+   "nama": "EKA NAYLA QAIRANI",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 175,
+   "nip": "LMG-2024-1009",
+   "nama": "NURUL ALFIYAH",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 554,
+   "nip": "LMG-2025-303",
+   "nama": "Wilda",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 790,
+   "nip": "LMG-2025-662",
+   "nama": "LINGGA RACHMATIKA R",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 904,
+   "nip": "LMG-2025-743",
+   "nama": "EKA RAHAYU WULANDARI",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 174,
+   "nip": "LMG-2024-947",
+   "nama": "RAHMATUS SIAMI ZULFIA",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 682,
+   "nip": "LMG-2025-454",
+   "nama": "EMY",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 13,
+   "nip": "LMG-2016-022",
+   "nama": "SRI SUNARTI",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 63,
+   "nip": "LMG-2022-307",
+   "nama": "PUPUT INDRAWATI",
+   "tl_nip": "LMG-2022-307",
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 194,
+   "nip": "LMG-2025-157",
+   "nama": "NABILA EKA MARSYA A",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 576,
+   "nip": "LMG-2025-446",
+   "nama": "ANNA AYUNDA",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 655,
+   "nip": "LMG-2025-520",
+   "nama": "NAGITA YUANANDA ISTALFATAN N",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1086,
+   "nip": "LMG-2026-1047",
+   "nama": "NOVITA DITA YULIANI",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 59,
+   "nip": "LMG-2025-742",
+   "nama": "FENCI PERMATA FIRNA",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 449,
+   "nip": "LMG-2025-136",
+   "nama": "HAPPY MASLUKHA",
+   "tl_nip": "LMG-2016-022",
+   "atasan_nip": "LMG-2016-022",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 355,
+   "nip": "LMG-2025-285",
+   "nama": "NILAL AMANI FITRIA",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 480,
+   "nip": "LMG-2025-208",
+   "nama": "ADITYO EKA PRASETYA",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 660,
+   "nip": "LMG-2025-515",
+   "nama": "RIFFO ARMANDO",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 567,
+   "nip": "LMG-2025-451",
+   "nama": "LAILATUL FITRIA SHOLEHATUN NIKMAH",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 570,
+   "nip": "LMG-2025-393",
+   "nama": "OKTA AYU INDARWATI",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 574,
+   "nip": "LMG-2025-450",
+   "nama": "NUR AINI",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 596,
+   "nip": "LMG-2025-457",
+   "nama": "FONI SELLA AYU NINGTIYAS",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 81,
+   "nip": "LMG-2025-746",
+   "nama": "ANAS SOFI QONIT TATILAH",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 456,
+   "nip": "LMG-2025-169",
+   "nama": "WANDA LEVIA AGUSTINA",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1034,
+   "nip": "LMG-2026-993",
+   "nama": "SITI MARIFATUL KHOIRIYAH",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1035,
+   "nip": "LMG-2026-994",
+   "nama": "INDAH ZULFIYA",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1036,
+   "nip": "LMG-2026-995",
+   "nama": "DIANA EKA SETIAWATI",
+   "tl_nip": "LMG-2024-947",
+   "atasan_nip": "LMG-2024-947",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 5,
+   "nip": "LMG-2015-012",
+   "nama": "YULIATIN",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 7,
+   "nip": "LMG-2015-014",
+   "nama": "ANITA",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2016-016",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 9,
+   "nip": "LMG-2016-016",
+   "nama": "NURKHASANAH",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 20,
+   "nip": "LMG-2018-001",
+   "nama": "DIAN NOVITA ROSIDA",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 46,
+   "nip": "LMG-2025-176",
+   "nama": "DWI BAGUS SANTOSO",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 48,
+   "nip": "LMG-2021-130",
+   "nama": "M.JAMALUDIN AKBAR",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 53,
+   "nip": "LMG-2021-147",
+   "nama": "ABDUL ROUF KHOIRI",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2015-012",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 69,
+   "nip": "LMG-2022-311",
+   "nama": "PRAYOGA DWI CAHYO",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 72,
+   "nip": "LMG-2022-419",
+   "nama": "RIO SARNUDIN",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 75,
+   "nip": "LMG-2022-455",
+   "nama": "NIKO YUDHO BINTORO",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 76,
+   "nip": "LMG-2022-494",
+   "nama": "DANDI MAHA PUTRA",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 117,
+   "nip": "LMG-2023-751",
+   "nama": "RAIHAN RANGGA ANDHIKA P",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 122,
+   "nip": "LMG-2023-579",
+   "nama": "TONI IKHWANDI",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 123,
+   "nip": "LMG-2023-589",
+   "nama": "ANGGI ALFRIADIN",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 126,
+   "nip": "LMG-2023-702",
+   "nama": "MUHAMMAD DAFIN WIDYANTO",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 131,
+   "nip": "LMG-2023-758",
+   "nama": "HENDRIK WIJAYA",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 135,
+   "nip": "LMG-2023-793",
+   "nama": "FARID JUNAIDI PRASTYO",
+   "tl_nip": "LMG-2021-147",
+   "atasan_nip": "LMG-2021-147",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 142,
+   "nip": "LMG-2024-244",
+   "nama": "MOKHAMAD ILHAM MATINU J",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 143,
+   "nip": "LMG-2024-245",
+   "nama": "ANDRI SETIAWAN",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 343,
+   "nip": "LMG-2025-280",
+   "nama": "AHMAD ABDUL SAFARI",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 472,
+   "nip": "LMG-2025-215",
+   "nama": "ELVIAN CATUR WIJAYANTI",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 545,
+   "nip": "LMG-2025-423",
+   "nama": "AHMAD HIKMA KHOIRUL HUDA",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 550,
+   "nip": "LMG-2025-372",
+   "nama": "RIANTIKA DWI JAYANTI",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 584,
+   "nip": "LMG-2025-302",
+   "nama": "APRILIA IVANAX",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 589,
+   "nip": "LMG-2025-339",
+   "nama": "WAHYU IMANUDIN HARIS",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 611,
+   "nip": "LMG-2025-164",
+   "nama": "M WAHYU DAFFA RAMADAN",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 650,
+   "nip": "LMG-2025-509",
+   "nama": "FAUZI RAHMATULLOH",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 690,
+   "nip": "LMG-2025-564",
+   "nama": "RIZU CANDRA WAHYU ARDIANSYAH",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 704,
+   "nip": "LMG-2025-336",
+   "nama": "ACHMAD ZACKY AWALUDIN",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 737,
+   "nip": "LMG-2025-613",
+   "nama": "MUHAMAD ILHAM DWI CAHYO",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 738,
+   "nip": "LMG-2025-616",
+   "nama": "AHMAD NAUFAL AKMALLUDIN",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 742,
+   "nip": "LMG-2025-620",
+   "nama": "SARUL GUNAWAN",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 773,
+   "nip": "LMG-2025-671",
+   "nama": "ANDIKA RISKI APRILIA",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 807,
+   "nip": "LMG-2025-717",
+   "nama": "M NUR AINUN WACHID",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 816,
+   "nip": "LMG-2025-739",
+   "nama": "SRI WAHYUNI",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 842,
+   "nip": "LMG-2025-763",
+   "nama": "FIRANA WAHYU FEBRIYANTI DEWI",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 846,
+   "nip": "LMG-2025-779",
+   "nama": "M ZIDNI NUROH",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 855,
+   "nip": "LMG-2025-812",
+   "nama": "RAYSYAH MUKAROMAH",
+   "tl_nip": "LMG-2021-130",
+   "atasan_nip": "LMG-2021-130",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 917,
+   "nip": "LMG-2026-864",
+   "nama": "SITI FARIKHATU KHOLIDAH",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 952,
+   "nip": "LMG-2026-909",
+   "nama": "NURLINDAH AYU FERLISIAH",
+   "tl_nip": "LMG-2022-455",
+   "atasan_nip": "LMG-2022-455",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 970,
+   "nip": "LMG-2026-926",
+   "nama": "AFRIZAL ANANDA PUTRA",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 972,
+   "nip": "LMG-2026-929",
+   "nama": "MOH. SYARIF HIDAYATULLAH",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 978,
+   "nip": "LMG-2026-935",
+   "nama": "RADIKA DWI SAPUTRA",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 999,
+   "nip": "LMG-2026-958",
+   "nama": "Zacky Febian Kusuma",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1008,
+   "nip": "LMG-2026-966",
+   "nama": "NIA NUR OCTAVIA",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1021,
+   "nip": "LMG-2026-980",
+   "nama": "IHSAN TEGAR PRAYOGA",
+   "tl_nip": "LMG-2015-014",
+   "atasan_nip": "LMG-2015-014",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1022,
+   "nip": "LMG-2026-981",
+   "nama": "RETNO AYU ANGGRAENI",
+   "tl_nip": "LMG-2023-775",
+   "atasan_nip": "LMG-2023-775",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1023,
+   "nip": "LMG-2026-982",
+   "nama": "YENIS SEFTIA FITRI RAMADHANI",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1026,
+   "nip": "LMG-2026-985",
+   "nama": "SHUFI PUTRI RUSDIYANTI",
+   "tl_nip": "LMG-2022-311",
+   "atasan_nip": "LMG-2022-311",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 118,
+   "nip": "LMG-2023-569",
+   "nama": "KERINNA",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 144,
+   "nip": "LMG-2025-151",
+   "nama": "NAJWA PUTRI SALSABILLAH",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 188,
+   "nip": "LMG-2024-230",
+   "nama": "TRI ULAN IRNAWATI",
+   "tl_nip": "LMG-2024-230",
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 196,
+   "nip": "LMG-2024-308",
+   "nama": "DEWI SAGITA",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-230",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 510,
+   "nip": "LMG-2025-453",
+   "nama": "NUR AINNIYAH SHOLIKHAH",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 558,
+   "nip": "LMG-2025-426",
+   "nama": "AHMAD ZAINUL AZHAR",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 602,
+   "nip": "LMG-2025-458",
+   "nama": "NADILA AYU ALFIA",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2023-569",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 659,
+   "nip": "LMG-2025-518",
+   "nama": "ASROFIL WAHYUDI",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 679,
+   "nip": "LMG-2025-556",
+   "nama": "DAVA DWI HENDRAWAN",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1044,
+   "nip": "LMG-2026-1005",
+   "nama": "THARIQ",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1074,
+   "nip": "LMG-2026-1039",
+   "nama": "SITI SOFIYATI",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1081,
+   "nip": "LMG-2026-1041",
+   "nama": "NUR AINI P",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1084,
+   "nip": "LMG-2026-1045",
+   "nama": "NOVA SHERLY ALIVIA",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 192,
+   "nip": "LMG-2025-156",
+   "nama": "FAIZAH ERKA MAYLANI",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 200,
+   "nip": "LMG-2024-327",
+   "nama": "LILIS NUR QOMARIYAH",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-230",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 486,
+   "nip": "LMG-2025-212",
+   "nama": "Widia Fazira",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2023-569",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 569,
+   "nip": "LMG-2025-435",
+   "nama": "ISVANDIANA ZAHROTUL JANNAH",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 635,
+   "nip": "LMG-2025-500",
+   "nama": "Hendrian",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 661,
+   "nip": "LMG-2025-524",
+   "nama": "INDRA DWI LUKMANTORO",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 667,
+   "nip": "LMG-2025-543",
+   "nama": "NAZILA PUTRI AULIYA",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 668,
+   "nip": "LMG-2025-541",
+   "nama": "INDRI AIDA",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 676,
+   "nip": "LMG-2025-553",
+   "nama": "MOH ALIMUN KHAKIM",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 745,
+   "nip": "LMG-2025-630",
+   "nama": "LUNA AULIA",
+   "tl_nip": "LMG-2024-230",
+   "atasan_nip": "LMG-2024-230",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 746,
+   "nip": "LMG-2025-626",
+   "nama": "SHERLEY NUR FADHILAH",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 748,
+   "nip": "LMG-2025-629",
+   "nama": "SITI AISYAH AHMAD ",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 627,
+   "nip": "LMG-2025-473",
+   "nama": "Farida puspitasari",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 629,
+   "nip": "LMG-2025-492",
+   "nama": "Amelia putri",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 631,
+   "nip": "LMG-2025-489",
+   "nama": "YESIKA DEWI LESTARI",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 653,
+   "nip": "LMG-2025-521",
+   "nama": "MUJAHIDAH SHOFINA",
+   "tl_nip": "LMG-2024-230",
+   "atasan_nip": "LMG-2024-230",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 654,
+   "nip": "LMG-2025-519",
+   "nama": "NUFIYA ALFA ARIDA",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 675,
+   "nip": "LMG-2025-549",
+   "nama": "REFINO RAMADHANI CANDRA W",
+   "tl_nip": "LMG-2025-212",
+   "atasan_nip": "LMG-2025-212",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 730,
+   "nip": "LMG-2025-582",
+   "nama": "EKA LISTIANA",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 28,
+   "nip": "LMG-2018-053",
+   "nama": "SUPI",
+   "tl_nip": "LMG-2020-105",
+   "atasan_nip": "LMG-2020-105",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 87,
+   "nip": "LMG-2022-484",
+   "nama": "YAYUK EKOWATI",
+   "tl_nip": "LMG-2020-105",
+   "atasan_nip": "LMG-2020-105",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 16,
+   "nip": "LMG-2017-028",
+   "nama": "SULAIKAH",
+   "tl_nip": null,
+   "atasan_nip": "LMG-2025-238",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 157,
+   "nip": "LMG-2024-874",
+   "nama": "AHMAD SURURI",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 158,
+   "nip": "LMG-2024-1050",
+   "nama": "SUWARI",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 160,
+   "nip": "LMG-2024-232",
+   "nama": "SUKAMTO",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 162,
+   "nip": "LMG-2024-277",
+   "nama": "UJENG NOVIANA",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 163,
+   "nip": "LMG-2024-309",
+   "nama": "SITI JAMIL RATNAWATI",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 613,
+   "nip": "LMG-2025-370",
+   "nama": "HAJAR SUNTORO",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 815,
+   "nip": "LMG-2025-699",
+   "nama": "KHOIRUL ANAM",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": "LMG-2024-874",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 876,
+   "nip": "LMG-2025-297",
+   "nama": "MOCHAMAD ABDUL WAKID",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 1038,
+   "nip": "LMG-2026-997",
+   "nama": "LABIB NASIRUDIN",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 1043,
+   "nip": "LMG-2026-1004",
+   "nama": "ABD. ROUF KHOIRI",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": "LMG-2024-874",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1063,
+   "nip": "LMG-2026-1024",
+   "nama": "ALIF ARYA FEBRIANTO",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 1073,
+   "nip": "LMG-2026-1035",
+   "nama": "FERRY ARDIAN MAULANA PUTRA",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 562,
+   "nip": "LMG-2025-366",
+   "nama": "GILANG SATRIA NANDA P",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 671,
+   "nip": "LMG-2025-542",
+   "nama": "DIVA PUTRI ARIYANTI",
+   "tl_nip": "LMG-2024-230",
+   "atasan_nip": "LMG-2024-230",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 727,
+   "nip": "LMG-2025-579",
+   "nama": "FARAH LISA NADIYA",
+   "tl_nip": "LMG-2024-308",
+   "atasan_nip": "LMG-2024-308",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 620,
+   "nip": "LMG-2025-478",
+   "nama": "Afidatul kusmiati",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 166,
+   "nip": "LMG-2025-455",
+   "nama": "PANJI DWI ARDIANSYAH",
+   "tl_nip": "LMG-2025-458",
+   "atasan_nip": "LMG-2025-458",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 559,
+   "nip": "LMG-2025-444",
+   "nama": "IRVAN MAULANA",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 191,
+   "nip": "LMG-2025-158",
+   "nama": "NOVA GITA LINDA SAFITRI",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 356,
+   "nip": "LMG-2025-284",
+   "nama": "FITRI ERA FAZIRAH",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 481,
+   "nip": "LMG-2025-209",
+   "nama": "DAFFA ISLAMIC SETYONO",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 482,
+   "nip": "LMG-2025-210",
+   "nama": "M RASSYA EIDI PRATAMA",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 573,
+   "nip": "LMG-2025-362",
+   "nama": "MARCELLA ANGGRAENI",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 603,
+   "nip": "LMG-2025-456",
+   "nama": "DWI RISKI AKBAR M",
+   "tl_nip": "LMG-2024-327",
+   "atasan_nip": "LMG-2024-327",
+   "set": [
+    "tl_id",
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 159,
+   "nip": "LMG-2024-1039",
+   "nama": "SUHAR",
+   "tl_nip": "LMG-2024-874",
+   "atasan_nip": null,
+   "set": [
+    "tl_id"
+   ]
+  },
+  {
+   "id": 121,
+   "nip": "LMG-2024-321",
+   "nama": "KIDUNG ALFIANI SIDIQ",
+   "tl_nip": null,
+   "atasan_nip": "PIN:897",
+   "set": [
+    "atasan_id"
+   ]
+  },
+  {
+   "id": 1078,
+   "nip": "LMG-2026-1050",
+   "nama": "MOH. MISWAR FARID FANSA",
+   "tl_nip": null,
+   "atasan_nip": "PIN:897",
+   "set": [
+    "atasan_id"
+   ]
+  }
+ ],
+ "jabatan": [
+  {
+   "id": 937,
+   "nip": "LMG-2026-889",
+   "nama": "SANTI APRILIA",
+   "set": {
+    "job_level": "Operator"
+   }
+  },
+  {
+   "id": 135,
+   "nip": "LMG-2023-793",
+   "nama": "FARID JUNAIDI PRASTYO",
+   "set": {
+    "job_title": "Checker"
+   }
+  },
+  {
+   "id": 11,
+   "nip": "LMG-2016-019",
+   "nama": "TUTIK",
+   "set": {
+    "job_title": "SPV Cabut",
+    "job_level": "Supervisor"
+   }
+  },
+  {
+   "id": 3,
+   "nip": "LMG-2015-005",
+   "nama": "SRI UTAMI",
+   "set": {
+    "job_title": "GTL Cabut",
+    "job_level": "Group Team Leader"
+   }
+  },
+  {
+   "id": 32,
+   "nip": "LMG-2019-069",
+   "nama": "INDAH PERMATA SARI",
+   "set": {
+    "job_title": "TL Grading HI",
+    "job_level": "Team Leader",
+    "bagian": "Grading HI"
+   }
+  },
+  {
+   "id": 582,
+   "nip": "LMG-2025-385",
+   "nama": "NAZILATUR RAHMA",
+   "set": {
+    "bagian": "Grading HI"
+   }
+  },
+  {
+   "id": 1094,
+   "nip": "LMG-2026-1056",
+   "nama": "WIDIYA SHORIKHUL MASYRIFAH",
+   "set": {
+    "bagian": "Grading HI"
+   }
+  }
+ ],
+ "template": [
+  {
+   "nip": "LMG-2016-019",
+   "kode": "spv",
+   "nama": "TUTIK"
+  },
+  {
+   "nip": "LMG-2015-005",
+   "kode": "gtl",
+   "nama": "SRI UTAMI"
+  },
+  {
+   "nip": "LMG-2019-069",
+   "kode": "dry-grading",
+   "nama": "INDAH PERMATA SARI"
+  },
+  {
+   "nip": "LMG-2025-385",
+   "kode": "dry-grading",
+   "nama": "NAZILATUR RAHMA"
+  },
+  {
+   "nip": "LMG-2026-1056",
+   "kode": "dry-grading",
+   "nama": "WIDIYA SHORIKHUL MASYRIFAH"
+  },
+  {
+   "nip": "LMG-2025-526",
+   "kode": "dry-grading",
+   "nama": "MUTIARA TSANIA SALSABILA"
+  }
+ ],
+ "resign": [
+  {
+   "id": 237,
+   "nip": "LMG-2024-1046",
+   "nama": "MUH RAMDHANI",
+   "tanggal": "2026-11-02",
+   "tanggal_default": false
+  },
+  {
+   "id": 723,
+   "nip": "LMG-2025-605",
+   "nama": "Sumali",
+   "tanggal": "2026-11-09",
+   "tanggal_default": false
+  },
+  {
+   "id": 700,
+   "nip": "LMG-2025-538",
+   "nama": "ANDIKA BRIYAN MAULANA",
+   "tanggal": "2026-11-13",
+   "tanggal_default": false
+  },
+  {
+   "id": 1091,
+   "nip": "LMG-2026-1053",
+   "nama": "JEANIE ALFYAN TRIE RESTANTI",
+   "tanggal": "2026-11-20",
+   "tanggal_default": false
+  },
+  {
+   "id": 1092,
+   "nip": "LMG-2026-1054",
+   "nama": "MOH ADITIYA WIRAWAN",
+   "tanggal": "2026-11-21",
+   "tanggal_default": false
+  },
+  {
+   "id": 346,
+   "nip": "LMG-2024-371",
+   "nama": "M. RIZA ARMADANI",
+   "tanggal": "2026-11-21",
+   "tanggal_default": false
+  },
+  {
+   "id": 1090,
+   "nip": "LMG-2026-1052",
+   "nama": "ANDINI DWI SRILESTARI",
+   "tanggal": "2026-11-23",
+   "tanggal_default": false
+  },
+  {
+   "id": 1101,
+   "nip": "LMG-2026-1061",
+   "nama": "HANDIKA DWI PUTRA",
+   "tanggal": "2026-11-27",
+   "tanggal_default": false
+  },
+  {
+   "id": 873,
+   "nip": "LMG-2025-803",
+   "nama": "DYAH ESTI KURNIAWATI",
+   "tanggal": "2026-11-27",
+   "tanggal_default": false
+  },
+  {
+   "id": 907,
+   "nip": "LMG-2025-857",
+   "nama": "AMANDA LARASSATI",
+   "tanggal": "2026-12-01",
+   "tanggal_default": false
+  },
+  {
+   "id": 285,
+   "nip": "LMG-2024-184",
+   "nama": "EKO REONALD DOLINGGA P.",
+   "tanggal": "2026-12-01",
+   "tanggal_default": false
+  },
+  {
+   "id": 1100,
+   "nip": "LMG-2026-1057",
+   "nama": "MOCH RIKKY SOFIAN",
+   "tanggal": "2026-11-26",
+   "tanggal_default": false
+  },
+  {
+   "id": 974,
+   "nip": "LMG-2026-931",
+   "nama": "DANI RAHMAN SHOLIHUDDIN",
+   "tanggal": "2026-11-02",
+   "tanggal_default": false
+  },
+  {
+   "id": 1066,
+   "nip": "LMG-2026-1027",
+   "nama": "ANANDA AYU ROSITA",
+   "tanggal": "2026-12-03",
+   "tanggal_default": true
+  },
+  {
+   "id": 80,
+   "nip": "LMG-2025-747",
+   "nama": "HANIFATUL NUR AINI",
+   "tanggal": "2026-12-03",
+   "tanggal_default": true
+  },
+  {
+   "id": 261,
+   "nip": "LMG-2024-124",
+   "nama": "USWATUN KHASANA",
+   "tanggal": "2026-12-03",
+   "tanggal_default": true
+  },
+  {
+   "id": 930,
+   "nip": "LMG-2026-882",
+   "nama": "SASKIA NURLINDA MIFTAKHUL JANNAH",
+   "tanggal": "2026-12-03",
+   "tanggal_default": true
+  }
+ ],
+ "edric_bawahan": [
+  "LMG-2025-143",
+  "LMG-2025-371"
+ ],
+ "catatan": "SPV HRGA (Marines) resign 1 Des 2026; HRD dan GA sementara dinilai Edric (PIN 897)."
+}
