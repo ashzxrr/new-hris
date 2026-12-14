@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\AbsensiController;
 use App\Http\Controllers\AbsensiPublikController;
+use App\Http\Controllers\ArsipMasterController;
+use App\Http\Controllers\DokumenController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BoronganController;
 use App\Http\Controllers\DashboardController;
@@ -88,6 +90,7 @@ Route::middleware(['auth:admin', 'restrict.penilai'])->group(function () {
 
     Route::middleware(['auth.admin', 'role:admin,hrd,ga'])->group(function () {
         Route::get('/turnover', [TurnoverController::class, 'index'])->name('turnover.index');
+        Route::get('/turnover/karyawan-baru', [TurnoverController::class, 'newEmployees'])->name('turnover.new-employees');
         Route::put('/turnover/riwayat', [TurnoverController::class, 'update'])->name('turnover.update');
         Route::get('/karyawan', [KaryawanController::class, 'index'])->name('karyawan.index');
         Route::get('/karyawan/sync', [KaryawanController::class, 'syncPreview'])->name('karyawan.sync');
@@ -114,6 +117,33 @@ Route::middleware(['auth:admin', 'restrict.penilai'])->group(function () {
         Route::post('/absensi/detail/export', [AbsensiController::class, 'exportDetail'])->name('absensi.detail.export');
         Route::post('/absensi/notes/bulk', [AbsensiController::class, 'storeBulkNotes'])->name('absensi.notes.bulk');
     });
+
+    Route::prefix('arsip-dokumen/master/{jenis}')
+        ->name('arsip-dokumen.master.')
+        ->middleware(['auth.admin', 'can:arsip-dokumen.akses'])
+        ->group(function () {
+            Route::get('/', [ArsipMasterController::class, 'index'])->name('index')->whereIn('jenis', ['lokasi', 'rak', 'kategori']);
+            Route::get('/{id}/edit', [ArsipMasterController::class, 'edit'])->name('edit')->whereIn('jenis', ['lokasi', 'rak', 'kategori'])->whereNumber('id');
+            Route::post('/', [ArsipMasterController::class, 'store'])->name('store')->whereIn('jenis', ['lokasi', 'rak', 'kategori']);
+            Route::put('/{id}', [ArsipMasterController::class, 'update'])->name('update')->whereIn('jenis', ['lokasi', 'rak', 'kategori'])->whereNumber('id');
+            Route::delete('/{id}', [ArsipMasterController::class, 'destroy'])->name('destroy')->whereIn('jenis', ['lokasi', 'rak', 'kategori'])->whereNumber('id');
+        });
+
+    Route::prefix('arsip-dokumen')
+        ->name('arsip-dokumen.')
+        ->middleware(['auth.admin', 'can:arsip-dokumen.akses'])
+        ->group(function () {
+            Route::get('/', [DokumenController::class, 'index'])->name('index');
+            Route::get('/export', [DokumenController::class, 'export'])->name('export');
+            Route::get('/create', [DokumenController::class, 'create'])->name('create');
+            Route::post('/', [DokumenController::class, 'store'])->name('store');
+            Route::get('/{dokumen}', [DokumenController::class, 'show'])->name('show')->whereNumber('dokumen');
+            Route::get('/{dokumen}/edit', [DokumenController::class, 'edit'])->name('edit')->whereNumber('dokumen');
+            Route::put('/{dokumen}', [DokumenController::class, 'update'])->name('update')->whereNumber('dokumen');
+            Route::delete('/{dokumen}', [DokumenController::class, 'destroy'])->name('destroy')->whereNumber('dokumen');
+            Route::get('/{dokumen}/files/{file}/preview', [DokumenController::class, 'previewFile'])->name('files.preview')->whereNumber('dokumen')->whereNumber('file');
+            Route::get('/{dokumen}/files/{file}/download', [DokumenController::class, 'downloadFile'])->name('files.download')->whereNumber('dokumen')->whereNumber('file');
+        });
 
     Route::middleware(['auth.admin'])->group(function () {
         Route::get('/tl-bawahan', [TlBawahanController::class, 'index'])->name('tl-bawahan.index');

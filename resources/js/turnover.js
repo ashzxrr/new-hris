@@ -1,5 +1,7 @@
 import Chart from 'chart.js/auto';
 
+Chart.defaults.font.family = 'inherit';
+
 const turnoverForm = document.querySelector('form[action*="/turnover/riwayat"]');
 
 if (turnoverForm instanceof HTMLFormElement) {
@@ -126,8 +128,6 @@ if (canvas instanceof HTMLCanvasElement) {
         },
     };
 
-    Chart.defaults.font.family = 'inherit';
-
     new Chart(canvas, {
         type: 'bar',
         data: {
@@ -184,5 +184,110 @@ if (canvas instanceof HTMLCanvasElement) {
             },
         },
         plugins: [barLabels, netRow],
+    });
+}
+
+const retentionCanvas = document.getElementById('newEmployeeRetentionChart');
+
+if (retentionCanvas instanceof HTMLCanvasElement) {
+    const points = JSON.parse(retentionCanvas.dataset.retention || '[]');
+
+    new Chart(retentionCanvas, {
+        type: 'line',
+        data: {
+            labels: points.map(point => point.label),
+            datasets: [{
+                label: 'Retention',
+                data: points.map(point => point.retention),
+                borderColor: '#1B7A4A',
+                backgroundColor: '#1B7A4A22',
+                pointBackgroundColor: '#1B7A4A',
+                pointRadius: 4,
+                tension: 0.25,
+                spanGaps: false,
+                fill: true,
+            }],
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+                legend: { display: false },
+                tooltip: {
+                    callbacks: {
+                        label: context => context.parsed.y === null ? 'Belum matang' : `Retention: ${context.parsed.y}%`,
+                    },
+                },
+            },
+            scales: {
+                x: {
+                    grid: { display: false },
+                    ticks: { color: '#567C8D', font: { size: 11 } },
+                    border: { color: '#C8D9E6' },
+                },
+                y: {
+                    min: 0,
+                    max: 100,
+                    grid: { color: '#EAF1F6' },
+                    border: { display: false },
+                    ticks: { color: '#8BAFC4', callback: value => `${value}%` },
+                },
+            },
+        },
+    });
+}
+
+const newEmployeeResignCanvas = document.getElementById('newEmployeeResignChart');
+
+if (newEmployeeResignCanvas instanceof HTMLCanvasElement) {
+    const months = JSON.parse(newEmployeeResignCanvas.dataset.months || '[]');
+
+    new Chart(newEmployeeResignCanvas, {
+        type: 'bar',
+        data: {
+            labels: months.map(month => month.label),
+            datasets: [
+                {
+                    label: 'Resign karyawan baru',
+                    data: months.map(month => month.new_resigns),
+                    backgroundColor: '#B91C1C',
+                    borderRadius: { topLeft: 4, topRight: 4 },
+                    maxBarThickness: 26,
+                },
+                {
+                    label: 'Total resign',
+                    data: months.map(month => month.total_resigns),
+                    backgroundColor: '#567C8D',
+                    borderRadius: { topLeft: 4, topRight: 4 },
+                    maxBarThickness: 26,
+                },
+            ],
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+                legend: {
+                    display: true,
+                    position: 'bottom',
+                    labels: { color: '#567C8D', boxWidth: 10, font: { size: 11 } },
+                },
+            },
+            scales: {
+                x: {
+                    grid: { display: false },
+                    ticks: { color: '#567C8D', font: { size: 10 }, maxRotation: 45, minRotation: 0 },
+                    border: { color: '#C8D9E6' },
+                },
+                y: {
+                    min: 0,
+                    grid: { color: '#EAF1F6' },
+                    border: { display: false },
+                    ticks: { color: '#8BAFC4', precision: 0 },
+                },
+            },
+        },
     });
 }

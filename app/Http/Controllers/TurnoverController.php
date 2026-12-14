@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\User;
+use App\Services\Turnover\NewEmployeeCohortService;
 use Carbon\CarbonImmutable;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
@@ -29,7 +30,7 @@ class TurnoverController extends Controller
         'discipline' => 'Pelanggaran peraturan',
     ];
 
-    public function index(Request $request): View
+    public function index(Request $request, NewEmployeeCohortService $cohortService): View
     {
         $availableYears = User::query()
             ->get(['tanggal_masuk', 'tanggal_resign'])
@@ -147,6 +148,7 @@ class TurnoverController extends Controller
             ->where('is_active', false)
             ->whereNull('tanggal_resign')
             ->count();
+        $evaluationsDue = $cohortService->evaluationsDueThisWeek();
 
         return view('turnover.index', compact(
             'activeEmployeeCount',
@@ -155,6 +157,7 @@ class TurnoverController extends Controller
             'employeeExits',
             'employeeResignCount',
             'employeeStartCount',
+            'evaluationsDue',
             'monthlyTrend',
             'reasonBreakdown',
             'resignReasons',
@@ -163,6 +166,36 @@ class TurnoverController extends Controller
             'undatedResignCount',
             'year',
         ));
+    }
+
+    public function newEmployees(Request $request, NewEmployeeCohortService $cohortService): View
+    {
+        $validated = $request->validate([
+            'group_by' => ['nullable', Rule::in(['day', 'week', 'month'])],
+            'from' => ['nullable', 'date_format:Y-m-d'],
+            'to' => ['nullable', 'date_format:Y-m-d', 'before_or_equal:today'],
+        ]);
+
+        $today = CarbonImmutable::today();
+        $from = CarbonImmutable::parse($validated['from'] ?? $today->subMonthsNoOverflow(11)->startOfMonth());
+        $to = CarbonImmutable::parse($validated['to'] ?? $today);
+
+        if ($from->gt($to)) {
+            throw ValidationException::withMessages([
+                'from' => 'Tanggal awal tidak boleh setelah tanggal akhir.',
+            ]);
+        }
+
+        $groupBy = $validated['group_by'] ?? 'month';
+        $analysis = $cohortService->dashboardData($from, $to, $groupBy);
+
+        return view('turnover.new-employees', [
+            ...$analysis,
+            'from' => $from->toDateString(),
+            'groupBy' => $groupBy,
+            'retentionDays' => [1, 3, 7, 14, 30, 60, 90],
+            'to' => $to->toDateString(),
+        ]);
     }
 
     public function update(Request $request): RedirectResponse

@@ -188,7 +188,14 @@
                     <td class="px-2 py-1.5 sticky left-8 bg-white z-10 border-r border-[#E5E7EB] text-slate-400">{{ $k->id }}</td>
                     <td class="px-2 py-1.5 sticky left-16 bg-white z-10 border-r border-[#E5E7EB] font-mono text-slate-400">{{ $k->pin }}</td>
                     <td class="px-2 py-1.5 sticky left-28 bg-white z-10 border-r border-[#E5E7EB] text-slate-600 uppercase min-w-[140px]">{{ strtoupper($machineUsers[$k->pin] ?? '-') }}</td>
-                    <td class="px-2 py-1.5 sticky left-[196px] bg-white z-10 border-r border-[#E5E7EB] font-medium text-slate-800 min-w-[160px]">{{ $k->nama }}</td>
+                    <td class="px-2 py-1.5 sticky left-[196px] bg-white z-10 border-r border-[#E5E7EB] font-medium text-slate-800 min-w-[160px]">
+                        <div class="flex items-center gap-2">
+                            <span>{{ $k->nama }}</span>
+                            @if($k->is_active && $k->is_karyawan_baru)
+                                <span class="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-semibold text-amber-800">Masa Baru</span>
+                            @endif
+                        </div>
+                    </td>
                     <td class="px-2 py-1.5 sticky left-[356px] bg-white z-10 border-r border-[#E5E7EB] text-slate-600 min-w-[130px]">{{ $k->nip ?: '-' }}</td>
                     <td class="px-2 py-1.5 text-slate-600">{{ $k->nik ?: '-' }}</td>
                     <td class="px-2 py-1.5 text-slate-600">{{ $k->jk === 'L' ? 'L' : 'P' }}</td>

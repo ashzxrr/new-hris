@@ -6,6 +6,10 @@
         <div>
             <h1 class="text-xl font-semibold text-[#2F4156]">Turnover Karyawan</h1>
             <p class="mt-1 text-sm text-[#567C8D]">Pantau karyawan masuk dan resign berdasarkan data HRIS.</p>
+            <nav class="mt-4 flex flex-wrap gap-2" aria-label="Navigasi Turnover">
+                <a href="{{ route('turnover.index') }}" aria-current="page" class="rounded-lg bg-[#2F4156] px-3 py-2 text-xs font-medium text-white">Turnover</a>
+                <a href="{{ route('turnover.new-employees') }}" class="rounded-lg border border-[#C8D9E6] bg-white px-3 py-2 text-xs font-medium text-[#567C8D] transition hover:bg-[#F8FAFC]">Karyawan Baru</a>
+            </nav>
         </div>
 
         <form method="GET" action="{{ route('turnover.index') }}" class="flex items-end gap-2">
@@ -20,6 +24,29 @@
             <button type="submit" class="pbtn pbtn-primary">Tampilkan</button>
         </form>
     </div>
+
+    @if($evaluationsDue->isNotEmpty())
+        <section class="rounded-xl border border-[#C8D9E6] bg-white p-5 shadow-[0_1px_4px_rgba(47,65,86,.06)]">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+                <div>
+                    <h2 class="text-sm font-semibold text-[#2F4156]">Evaluasi Karyawan Baru</h2>
+                    <p class="mt-1 text-xs text-[#8BAFC4]">Pengingat evaluasi H+7, H+30, atau H+80 yang jatuh tempo hari ini atau minggu ini.</p>
+                </div>
+                <a href="{{ route('turnover.new-employees') }}" class="text-xs font-medium text-[#567C8D] hover:underline">Lihat analisis karyawan baru</a>
+            </div>
+            <ul class="mt-4 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
+                @foreach($evaluationsDue as $evaluation)
+                    <li class="rounded-lg bg-[#F8FAFC] px-3 py-2.5 text-sm">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="font-medium text-[#2F4156]">{{ $evaluation['employee']->nama }}</span>
+                            <span class="shrink-0 rounded-full bg-[#EAF1F6] px-2 py-1 text-[11px] font-semibold text-[#567C8D]">H+{{ $evaluation['day'] }}</span>
+                        </div>
+                        <p class="mt-1 text-xs text-[#8BAFC4]">{{ $evaluation['employee']->bagian ?: 'Bagian belum dicatat' }} · {{ $evaluation['due_date']->isToday() ? 'Hari ini' : $evaluation['due_date']->format('d/m/Y') }}</p>
+                    </li>
+                @endforeach
+            </ul>
+        </section>
+    @endif
 
     @if($undatedResignCount > 0)
         <div class="flex items-start gap-3 rounded-xl border border-[#F3D28A] bg-[#FFF8E8] p-4 text-sm text-[#79520A]">

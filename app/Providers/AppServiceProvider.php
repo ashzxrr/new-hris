@@ -29,6 +29,9 @@ class AppServiceProvider extends ServiceProvider
     {
         $rolesPengelolaKpi = ['admin', 'hrd'];
 
+        Gate::define('arsip-dokumen.akses', fn ($akun): bool => $akun instanceof AuthUser
+            && in_array($akun->role, config('arsip_dokumen.access_roles', []), true));
+
         Gate::define('kpi.kelola', fn ($akun): bool => $akun instanceof AuthUser
             && in_array($akun->role, $rolesPengelolaKpi, true));
 

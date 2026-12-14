@@ -4,6 +4,10 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Database\Factories\UserFactory;
+use App\Support\SqlDateExpressions;
+use Carbon\CarbonImmutable;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
@@ -80,5 +84,61 @@ class User extends Authenticatable
             'tanggal_masuk' => 'date',
             'tanggal_resign' => 'date',
         ];
+    }
+
+    public function scopeKaryawanBaru(Builder $query): Builder
+    {
+        $cutoff = CarbonImmutable::today()->subMonthsNoOverflow(3)->toDateString();
+        $driver = $query->getQuery()->getConnection()->getDriverName();
+        $threeMonthsAfterStart = SqlDateExpressions::threeMonthsAfter('tanggal_masuk', $driver);
+
+        return $query
+            ->whereNotNull('tanggal_masuk')
+            ->where(function (Builder $query) use ($cutoff, $threeMonthsAfterStart): void {
+                $query->where(function (Builder $active) use ($cutoff): void {
+                    $active->where('is_active', true)
+                        ->whereDate('tanggal_masuk', '>', $cutoff);
+                })->orWhere(function (Builder $exited) use ($threeMonthsAfterStart): void {
+                    $exited->whereNotNull('tanggal_resign')
+                        ->whereRaw("tanggal_resign < {$threeMonthsAfterStart}");
+                });
+            });
+    }
+
+    protected function masaKerjaHari(): Attribute
+    {
+        return Attribute::get(function (): ?int {
+            if (! $this->tanggal_masuk) {
+                return null;
+            }
+
+            $tanggalAkhir = $this->tanggal_resign ?? (
+                $this->is_active ? CarbonImmutable::today() : null
+            );
+
+            if (! $tanggalAkhir) {
+                return null;
+            }
+
+            return (int) $this->tanggal_masuk->diffInDays($tanggalAkhir, false);
+        });
+    }
+
+    protected function isKaryawanBaru(): Attribute
+    {
+        return Attribute::get(function (): bool {
+            if (! $this->tanggal_masuk) {
+                return false;
+            }
+
+            if ($this->tanggal_resign) {
+                $threeMonthsAfterStart = CarbonImmutable::parse($this->tanggal_masuk)->addMonthsNoOverflow(3);
+
+                return $this->tanggal_resign->lt($threeMonthsAfterStart);
+            }
+
+            return (bool) $this->is_active
+                && $this->tanggal_masuk->gt(CarbonImmutable::today()->subMonthsNoOverflow(3));
+        });
     }
 }

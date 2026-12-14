@@ -146,6 +146,17 @@
                     @endif
                 </div>
 
+                @if($user?->can('arsip-dokumen.akses'))
+                    <div class="space-y-1 mb-6">
+                        <div class="px-3 py-2 text-[10px] font-semibold text-[#8BAFC4] uppercase tracking-wide">General Affairs</div>
+                        <a href="{{ route('arsip-dokumen.index') }}"
+                            class="flex items-center gap-2 px-3 py-2 text-[12.5px] rounded-lg transition {{ request()->routeIs('arsip-dokumen.*') ? 'bg-[#2F4156] text-white font-medium' : 'text-[#567C8D] hover:bg-[#D6E5EF]' }}">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 flex-shrink-0"><path d="M4 4h16v16H4z"/><path d="M8 4v16M4 9h4M4 14h4M12 8h5M12 12h5M12 16h5"/></svg>
+                            <span>Arsip Dokumen</span>
+                        </a>
+                    </div>
+                @endif
+
                 {{-- PAYROLL Section --}}
                 @if ($role && in_array($role, ['admin', 'payroll', 'hrd', 'ga'], true))
                 <div class="space-y-1 mb-6">
