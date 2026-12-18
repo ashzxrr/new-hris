@@ -195,7 +195,7 @@
             <p class="text-xs text-[#567C8D] mt-1">{{ $periode->nama }}</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-            @if($assessment && ! $dapatKelola)
+            @if($assessment && (! $dapatKelola || $penilaiLangsung))
                 <a href="{{ route('kpi.nilai.export', ['period' => $periode->id, 'karyawan' => $karyawan->id]) }}"
                     class="pbtn pbtn-primary pbtn-sm min-h-[44px]">
                     Export Excel
@@ -259,7 +259,7 @@
             <p class="font-semibold">Penilaian dikembalikan untuk revisi.</p>
             <p class="mt-1 whitespace-pre-line">{{ $assessment->catatan_hrd ?: 'HRD belum menambahkan catatan.' }}</p>
         </div>
-    @elseif($dapatKelola)
+    @elseif($dapatKelola && ! $penilaiLangsung)
         <div class="mb-4 rounded-xl border border-[#C8D9E6] bg-[#EAF1F6] p-4 text-sm text-[#2F4156]">
             Mode lihat: akun admin dan HRD tidak dapat mengubah nilai penilaian.
         </div>

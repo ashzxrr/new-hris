@@ -86,8 +86,9 @@ class KpiAccountController extends Controller
 
         $tanpaKaryawan = AuthUser::query()->where('role', 'penilai')->whereNull('karyawan_id')->orderBy('name')->get();
         $availableAccounts = AuthUser::query()
-            ->whereIn('role', ['admin', 'hrd', 'payroll', 'ga'])
+            ->whereIn('role', ['admin', 'hrd', 'payroll', 'ga', 'vp'])
             ->whereNull('karyawan_id')
+            ->where('is_active', 1)
             ->orderBy('name')->get();
 
         return view('kpi.akun', [
@@ -221,18 +222,56 @@ class KpiAccountController extends Controller
             'auth_user_id' => 'required|integer|exists:auth_users,id',
         ]);
 
-        $akun = AuthUser::query()->findOrFail($request->integer('auth_user_id'));
-        if (! in_array($akun->role, ['admin', 'hrd', 'payroll', 'ga'], true) || $akun->karyawan_id !== null) {
-            abort(403, 'Akun tersebut tidak dapat ditautkan.');
-        }
-        if (AuthUser::query()->where('karyawan_id', $karyawan->id)->exists()) {
-            throw ValidationException::withMessages(['karyawan' => 'Karyawan ini sudah memiliki akun.']);
-        }
+        $akun = DB::transaction(function () use ($request, $karyawan): AuthUser {
+            $akun = AuthUser::query()
+                ->lockForUpdate()
+                ->findOrFail($request->integer('auth_user_id'));
 
-        $akun->update(['karyawan_id' => $karyawan->id]);
+            if (
+                ! in_array($akun->role, ['admin', 'hrd', 'payroll', 'ga', 'vp'], true)
+                || $akun->karyawan_id !== null
+                || ! $akun->is_active
+            ) {
+                abort(403, 'Akun tersebut tidak dapat ditautkan.');
+            }
+
+            $akunLama = AuthUser::query()
+                ->where('karyawan_id', $karyawan->id)
+                ->lockForUpdate()
+                ->first();
+
+            if ($akunLama && $akunLama->role !== 'penilai') {
+                throw ValidationException::withMessages([
+                    'karyawan' => 'Karyawan ini sudah terhubung ke akun selain akun penilai.',
+                ]);
+            }
+
+            if ($akunLama) {
+                DB::table('users')
+                    ->where('atasan_auth_id', $akunLama->id)
+                    ->update([
+                        'atasan_auth_id' => $akun->id,
+                        'updated_at' => now(),
+                    ]);
+
+                $akunLama->update([
+                    'karyawan_id' => null,
+                    'is_active' => false,
+                ]);
+            }
+
+            $akun->update([
+                'name' => $karyawan->nama,
+                'karyawan_id' => $karyawan->id,
+                'can_review_kpi' => true,
+            ]);
+
+            return $akun;
+        });
+
         $this->logAction('menautkan akun yang sudah ada', $karyawan->id, $akun->username);
 
-        return back()->with('success', 'Akun berhasil ditautkan ke penilai.');
+        return back()->with('success', 'Akun jabatan berhasil ditautkan sebagai penilai. Akun penilai lama dinonaktifkan bila ada.');
     }
 
     public function createWithoutEmployee(Request $request)

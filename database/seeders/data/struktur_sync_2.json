@@ -1,0 +1,1715 @@
+{
+ "versi": 1,
+ "sumber": "users (9).csv + jawaban pemilik, 2026-12",
+ "catatan_ibu": "Ibu Djunita (CEO/president) belum dipakai sebagai penilai; Superintendent dan Ass Superintendent sementara dinilai Edric (PIN 897).",
+ "template_baru": [
+  {
+   "kode": "tl",
+   "nama": "Team Leader",
+   "model": "B",
+   "skala": {
+    "nilai": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "rentang": [
+     {
+      "dari": 1,
+      "sampai": 3,
+      "label": "Rendah",
+      "tingkat": "rendah"
+     },
+     {
+      "dari": 4,
+      "sampai": 7,
+      "label": "Sedang",
+      "tingkat": "sedang"
+     },
+     {
+      "dari": 8,
+      "sampai": 10,
+      "label": "Baik / Tinggi",
+      "tingkat": "tinggi"
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "nama": "General Competency",
+     "bobot": 30.0,
+     "urutan": 1,
+     "groups": [
+      {
+       "nama": "Integritas",
+       "deskripsi": "Tingkat kejujuran dan kepedulian karyawan atas keberhasilan unit /organisasi kerjanya dengan menerapkan SOP, serta komitmen untuk menerapkan prinsip prinsip moral yang ada di dalam pekerjaannya.",
+       "bobot": 3.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Mampu bertindak secara konsisten sesuai standart minimal aturan dan target perusahaan yang berlaku",
+         "urutan": 1,
+         "excel_row": 14,
+         "bobot": null
+        },
+        {
+         "nama": "Berusaha mengaplikasi rumusan corporate value baik kepada diri sendiri, rekan kerja ataupun konsumen",
+         "urutan": 2,
+         "excel_row": 15,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mempertanggungjawabkan kesalahan yang telah dilakukannya",
+         "urutan": 3,
+         "excel_row": 16,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kerja Sama",
+       "deskripsi": "Kemampuan untuk merencanakan dan melakukan pekerjaan bersama dengan orang atau kelompok lain, sekaligus kemampuan untuk menjadi bagian kelompok dalam melaksanakan tugas.",
+       "bobot": 2.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Mampu memberikan feedback (masukan) kepada team kerjanya.",
+         "urutan": 1,
+         "excel_row": 19,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengekspresikan gagasannya secara visioner",
+         "urutan": 2,
+         "excel_row": 20,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan partisipasi aktif dalam kerja team",
+         "urutan": 3,
+         "excel_row": 21,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin silaturahim serta menciptakan hubungan yang baik dengan orang lain di luar kelompoknya",
+         "urutan": 4,
+         "excel_row": 22,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Orientasi Terhadap Rekan Kerja",
+       "deskripsi": "Kemampuan untuk membantu atau melayani Konsumen, baik Konsumen dalam arti sesungguhnya maupun rekan pemakai hasil kerja karyawan.",
+       "bobot": 3.0,
+       "urutan": 3,
+       "indicators": [
+        {
+         "nama": "Mampu memberikan pelayanan yang baik kepada rekan kerja melebihi standart minimal",
+         "urutan": 1,
+         "excel_row": 25,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan keinginan untuk menggali dan mengidentifikasi kebutuhan rekan kerja",
+         "urutan": 2,
+         "excel_row": 26,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan kesungguhan dalam menanggapi pertanyaan atau permintaan rekan kerja",
+         "urutan": 3,
+         "excel_row": 27,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memberikan tanggapan yang relevan dan mudah dimengerti atas permintaan rekan kerja",
+         "urutan": 4,
+         "excel_row": 28,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Orientasi Terhadap Pencapaian Target",
+       "deskripsi": "Tingkat komitmen dan kepercayaan diri pada apa yang dikerjakan dengan menetapkan target yang tinggi baik bagi diri sendiri maupun orang lain atau bawahan yang menimbulkan dorongan untuk selalu meningkatkan usaha serta daya juang dalam menyelesaikannya, terutama di saat berhadapan dengan situasi sulit atau menantang.",
+       "bobot": 3.0,
+       "urutan": 4,
+       "indicators": [
+        {
+         "nama": "Mampu menetapkan target kerjanya secara pribadi.",
+         "urutan": 1,
+         "excel_row": 32,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu berusaha memenuhi target kerja pribadi yang telah ditetapkan",
+         "urutan": 2,
+         "excel_row": 33,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu aktif mencari masukan untuk untuk mengembangkan performa kerja dirinya",
+         "urutan": 3,
+         "excel_row": 34,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memanfaatkan idenya untuk meningkatkan kualitas kerjanya",
+         "urutan": 4,
+         "excel_row": 35,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Inisiatif & Kreatif",
+       "deskripsi": "Kemampuan untuk membuat gagasan-gagasan baru melalui pendekatan dan perspektif baru, serta kemampuan untuk mengkoordinasikannya secara kreatif untuk memperbaiki dan meningkatkan kinerja, serta untuk mengantisipasi masalah yang kemungkinan akan muncul.",
+       "bobot": 4.0,
+       "urutan": 5,
+       "indicators": [
+        {
+         "nama": "Mampu memahami standar kerja yang telah ditentukan oleh perusahaan atau unit kerjanya",
+         "urutan": 1,
+         "excel_row": 38,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan keingintahuan yang tinggi terhadap pekerjaan yang belum dikuasainya",
+         "urutan": 2,
+         "excel_row": 39,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengaplikasikan pengetahuan yang didapat untuk meningkatkan performa kerja",
+         "urutan": 3,
+         "excel_row": 40,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan usaha yang konsisten untuk mengatasi masalah yang muncul",
+         "urutan": 4,
+         "excel_row": 41,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Professionalisme",
+       "deskripsi": "Dorongan untuk bekerja dengan penuh tanggung jawab dan untuk memastikan penyelesaian tugas baik secara kualitas maupun kuantitas terutama berhubungan dengan pengaturan kerja, instruksi, informasi, data dan persoalan di tempat kerja.",
+       "bobot": 3.0,
+       "urutan": 6,
+       "indicators": [
+        {
+         "nama": "Mampu menjelaskan tujuan dan target kerja di wilayah kerjanya secara jelas",
+         "urutan": 1,
+         "excel_row": 44,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mempertanggung jawabkan pekerjaan yang menjadi tugasnya",
+         "urutan": 2,
+         "excel_row": 45,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengatasi tugas sulit yang dihadapinya secara efektif",
+         "urutan": 3,
+         "excel_row": 46,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu untuk tidak menyalahkan dan atau mengungkap keburukan rekan kerja kepada kelompok lainnya",
+         "urutan": 4,
+         "excel_row": 47,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Menganalisa",
+       "deskripsi": "Kemampun berfikir analitis-konseptual secara optimal dalam mengatasi isu, tantangan dan peluang yang muncul melalui proses identifikasi masalah, analisa masalah, dan sintesa berdasarkan perspektif yang menyeluruh dan komprehensif.",
+       "bobot": 3.0,
+       "urutan": 7,
+       "indicators": [
+        {
+         "nama": "Mampu mengumpulkan berbagai informasi dari berbagai sumber yang terkait dengan persoalan yang dihadapi",
+         "urutan": 1,
+         "excel_row": 50,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengetahui hubungan antara beberapa bagian atau sebab-akibat suatu masalah secara runtut dan logis",
+         "urutan": 2,
+         "excel_row": 51,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengenali adanya masalah yang berada di tempat kerjanya",
+         "urutan": 3,
+         "excel_row": 52,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu fokus pada hal-hal penting dan kritis dalam pekerjaannya",
+         "urutan": 4,
+         "excel_row": 53,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Berkomunikasi",
+       "deskripsi": "Kemampuan menyampaikan dan menerima pesan dari dan ke orang lain atau kelompok lain secara jelas dan terbuka, verbal maupun non verbal, lisan maupun tulisan, serta mampu meyakinkan pihak lain atas pesan tersebut.",
+       "bobot": 2.0,
+       "urutan": 8,
+       "indicators": [
+        {
+         "nama": "Mampu mempresentasikan kepada kelompok misi dan tujuan bersama secara jelas",
+         "urutan": 1,
+         "excel_row": 56,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu membuat dokumen-dokumen informal untuk menjamin komunikasi internal",
+         "urutan": 2,
+         "excel_row": 57,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu berkonsentrasi dan mendengarkan dengan baik tanpa memotong pembicaraan pihak lain, untuk menghadapi dan menghindari masalah",
+         "urutan": 3,
+         "excel_row": 58,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menggunakan komunikasi non verbal (misalnya: dengan bahasa tubuh, kontak mata, dll) bila diperlukan",
+         "urutan": 4,
+         "excel_row": 59,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Organizational Awareness",
+       "deskripsi": "Kemampuan untuk memahami struktur baik formal maupun informal organisasi, batasan, maupun masalah-masalah dan peluang di dalam organisasi.",
+       "bobot": 2.0,
+       "urutan": 9,
+       "indicators": [
+        {
+         "nama": "Mampu memahami peraturan dasar, khususnya yg berkaitan dengan hak dan kewajibannya sebagai karyawan",
+         "urutan": 1,
+         "excel_row": 61,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjelaskan struktur organisasi disetiap Devisinya",
+         "urutan": 2,
+         "excel_row": 62,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memanfaatkan struktur organisasi untuk mendukung aktivitas kerjanya (misalnya dengan mengetahui alur perintah setiap Devisinya).",
+         "urutan": 3,
+         "excel_row": 63,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memahami SOP (Standart Operating Procedure) terhadap aktivitas pekerjaan yang dilakukannya",
+         "urutan": 4,
+         "excel_row": 64,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Managerial",
+       "deskripsi": "Kemampuan menyusun rencana secara komprehensif, realistis, dan efektif untuk mencapai tujuan, mengimplementasikan secara efisien, serta mengembangkan sistem dan proses yang digunakan.",
+       "bobot": 3.0,
+       "urutan": 10,
+       "indicators": [
+        {
+         "nama": "Mampu mengorganisir dan memodifikasi tugas rutin secara efektif",
+         "urutan": 1,
+         "excel_row": 67,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menuliskan rencana kerja individual berdasarkan job desc dan kebutuhan kelompok kerja",
+         "urutan": 2,
+         "excel_row": 68,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memonitor proses pekerjaan secara rutin",
+         "urutan": 3,
+         "excel_row": 69,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengukur progres/perkembangan kerja harian/mingguan",
+         "urutan": 4,
+         "excel_row": 70,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Interpersonal",
+       "deskripsi": "Kemampuan berinteraksi dengan orang atau kelompok kerja secara baik dan terbuka, memahami berbagai perbedaan yang ada, mampu mengelola dan menyelesaikan konflik yang timbul.",
+       "bobot": 2.0,
+       "urutan": 11,
+       "indicators": [
+        {
+         "nama": "Mampu mengenal baik emosi maupun isi yang disampaikan orang lain dengan baik",
+         "urutan": 1,
+         "excel_row": 73,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin kerjasama formal di lingkungan kerjanya untuk membantu terlaksananya aktivitas.",
+         "urutan": 2,
+         "excel_row": 74,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin kerjasama formal di lingkungan kerjanya untuk menciptakan suatu peluang yang lebih baik",
+         "urutan": 3,
+         "excel_row": 75,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "umum"
+    },
+    {
+     "nama": "Teknikal Skill",
+     "bobot": 15.0,
+     "urutan": 2,
+     "groups": [
+      {
+       "nama": "Finansial",
+       "deskripsi": "Kemampuan untuk mengelola target di wilayah kerjanya secara maksimal dengan menggunakan S.O.P sesuai kebutuhan perusahaan.",
+       "bobot": 2.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Mampu menganalisa data estimasi di wilayah kerjanya untuk mengeliminasi kemungkinan terjadinya kesalahan.",
+         "urutan": 1,
+         "excel_row": 79,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menganalisa data produksi untuk kepentingan pencapaian target dan melakukan program-program efisiensi di wilayah kerjanya",
+         "urutan": 2,
+         "excel_row": 80,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Administrasi",
+       "deskripsi": "Kemampuan untuk mengelola wilayah kerjanya berhubungan dengan penambahan revenue yang telah ditentukan.",
+       "bobot": 10.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Mampu mengontrol kegiatan administasi disetiap Devisinya",
+         "urutan": 1,
+         "excel_row": 82,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memahami kegiatan adminitrasi",
+         "urutan": 2,
+         "excel_row": 83,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengontrol alur administrasi disetiap devisi",
+         "urutan": 3,
+         "excel_row": 84,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengkroscek kebenaran proses data administrasi disetiap alur pekerjaannya.",
+         "urutan": 4,
+         "excel_row": 85,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memonitoring keluar masuknya barang",
+         "urutan": 5,
+         "excel_row": 86,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memonitoring kelengkapan berbagai laporan yang diperlukan di wilayah kerjanya.",
+         "urutan": 6,
+         "excel_row": 87,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Asset",
+       "deskripsi": "Kemampuan untuk menggunakan dan memaksimalkan berbagai bentuk peralatan yang berada di wilayah kerjanya guna mendukung efektifitas kerja.",
+       "bobot": 3.0,
+       "urutan": 3,
+       "indicators": [
+        {
+         "nama": "Mampu mengoperasikan berbagai program komputerisasi untuk kelancaran operasional di wilayah kerjanya dengan baik (misalnya: word, excel. dll).",
+         "urutan": 1,
+         "excel_row": 89,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "khusus"
+    },
+    {
+     "nama": "Disiplin",
+     "bobot": 15.0,
+     "urutan": 3,
+     "groups": [
+      {
+       "nama": "Kedisiplinan",
+       "deskripsi": "Tingkat Kedisiplinan untuk semua SDM yang bekerja demi keamanan dan Kenyamanan bersama",
+       "bobot": 15.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Kehadiran ( Ijin, sakit, mangkir, keterlambatan)",
+         "urutan": 1,
+         "excel_row": 94,
+         "bobot": null
+        },
+        {
+         "nama": "Kebersihan diri, Kerapihan Ruangan Kerja",
+         "urutan": 2,
+         "excel_row": 95,
+         "bobot": null
+        },
+        {
+         "nama": "Seragam / Penampilan",
+         "urutan": 3,
+         "excel_row": 96,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "umum"
+    },
+    {
+     "nama": "Jobdesk",
+     "bobot": 40.0,
+     "urutan": 4,
+     "groups": [
+      {
+       "nama": "Hasil Kerja",
+       "deskripsi": "Kemampuan untuk mengelola wilayah kerjanya berhubungan dengan penambahan revenue yang telah ditentukan.",
+       "bobot": 30.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Memastikan kinerja operator sesuai SOP",
+         "urutan": 1,
+         "excel_row": 101,
+         "bobot": null
+        },
+        {
+         "nama": "Melaporkan hasil kerja operator",
+         "urutan": 2,
+         "excel_row": 102,
+         "bobot": null
+        },
+        {
+         "nama": "Mengontrol absensi operator",
+         "urutan": 3,
+         "excel_row": 103,
+         "bobot": null
+        },
+        {
+         "nama": "Memastikan target produksi tercapai sesuai jadwal.",
+         "urutan": 4,
+         "excel_row": 104,
+         "bobot": null
+        },
+        {
+         "nama": "Memastikan penggunaan bahan dan peralatan secara efektif.",
+         "urutan": 5,
+         "excel_row": 105,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Target",
+       "deskripsi": "Hasil akhir yang ingin dicapai oleh karyawan dalam menjalankan tugas dan tanggung jawabnya",
+       "bobot": 10.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Proses kerja sesuai SOP",
+         "urutan": 1,
+         "excel_row": 108,
+         "bobot": null
+        },
+        {
+         "nama": "Terpenuhinya target kerja",
+         "urutan": 2,
+         "excel_row": 109,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "khusus"
+    }
+   ],
+   "sumber_file": "KPI_GTL_UP_fiks.xlsx",
+   "sumber_sheet": "TL",
+   "catatan": "Form Team Leader (TL_UP.xlsx)."
+  },
+  {
+   "kode": "checker",
+   "nama": "Checker",
+   "model": "A",
+   "skala": {
+    "nilai": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "label": {
+     "1": "Kurang Sekali",
+     "2": "Kurang",
+     "3": "Cukup",
+     "4": "Baik",
+     "5": "Baik Sekali"
+    },
+    "rentang": [
+     {
+      "dari": 1,
+      "sampai": 2,
+      "label": "Rendah",
+      "tingkat": "rendah"
+     },
+     {
+      "dari": 3,
+      "sampai": 3,
+      "label": "Sedang",
+      "tingkat": "sedang"
+     },
+     {
+      "dari": 4,
+      "sampai": 5,
+      "label": "Baik",
+      "tingkat": "tinggi"
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "nama": "Job Description",
+     "bobot": 60.0,
+     "kategori": "khusus",
+     "urutan": 1,
+     "groups": [
+      {
+       "nama": "Job Description",
+       "deskripsi": null,
+       "bobot": null,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Memastikan kinerja operator seuai SOP",
+         "urutan": 1,
+         "excel_row": 13,
+         "bobot": 25.0
+        },
+        {
+         "nama": "Memastikan hasil kerja sesuai standart",
+         "urutan": 2,
+         "excel_row": 14,
+         "bobot": 25.0
+        },
+        {
+         "nama": "Menyiapkan penggunaan bahan baku dan peralatan secara efektif.",
+         "urutan": 3,
+         "excel_row": 15,
+         "bobot": 25.0
+        },
+        {
+         "nama": "Membantu kinerja team leader",
+         "urutan": 4,
+         "excel_row": 16,
+         "bobot": 25.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "nama": "Penilaian Keseharian",
+     "bobot": 40.0,
+     "kategori": "umum",
+     "urutan": 2,
+     "groups": [
+      {
+       "nama": "Penilaian Keseharian",
+       "deskripsi": null,
+       "bobot": null,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Inisiatif / Prakarsa : mampu memunculkan ide-ide untuk menyelesaikan pekerjaan atau untuk mencapai tujuan yang telah ditetapkan.",
+         "urutan": 1,
+         "excel_row": 20,
+         "bobot": 20.0
+        },
+        {
+         "nama": "Loyalitas : kesetiaan, pengabdian dan kepercayaan yang diberikan terhadap perusahaan, yang di dalamnya terdapat kejujuran dan tanggung jawab untuk berusaha memberikan pelayanan dan perilaku yang terbaik.",
+         "urutan": 2,
+         "excel_row": 21,
+         "bobot": 30.0
+        },
+        {
+         "nama": "5R : kegiatan penataan dan pemeliharaan area kerja untuk menciptakan lingkungan kerja yang bersih dan kerapihan area kerja untuk meningkatkan ketertiban, efisiensi dan meningkatkan kinerja perusahaan secara menyeluruh. 1. Ringkas : Pemisahan mana barang yang diperlukan mana barang yang tidak diperlukan. 2. Rapi : Menaruh barang / dokumen yang diperlukan sesuai dengan tempatnya. 3. Resik : Memeriksa membuat kondisinya bersih tidak kotor oleh sampah, noda dll. 4. Rawat : Pemeriksaan langsung terhadap alat kerja yang digunakan dan memiliki rasa menjaga dan memilikinya. 5. Rajin : Menumbuhkan kebiasaan yang kuat untuk mentaati apa yang sudah ditetapkan perusahaan dan berlanjut sampai menjadi budaya yang baik.",
+         "urutan": 3,
+         "excel_row": 22,
+         "bobot": 10.0
+        },
+        {
+         "nama": "Kecenderungan untuk berkembang : Mampu meningkatkan semangat kerja, mau menerima dan masukan masukan yang membangun dan terus berupaya untuk memberikan hasil terbaik untuk perusahaan.",
+         "urutan": 4,
+         "excel_row": 23,
+         "bobot": 10.0
+        },
+        {
+         "nama": "Konsistensi karyawan dalam mematuhi jadwal kerja yang telah ditetapkan perusahaan, termasuk hadir dan melakukan absensi sesuai ketentuan, datang tepat waktu, tidak meninggalkan pekerjaan sebelum jam kerja berakhir tanpa izin, serta mengikuti prosedur pengajuan izin. Tidak melakukan ketidakhadiran tanpa keterangan (alfa) dan mematuhi ketentuan perusahaan terkait keterlambatan, izin, serta ketidakhadiran kerja.",
+         "urutan": 5,
+         "excel_row": 24,
+         "bobot": 30.0
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "sumber_file": "KPI_GTL_UP_fiks.xlsx",
+   "sumber_sheet": "Cheker",
+   "catatan": "Form Checker (TL_UP.xlsx). Bobot blok 60/40 dan bobot JD dibagi rata adalah usulan default."
+  },
+  {
+   "kode": "dcu-staff",
+   "nama": "DCU Staff",
+   "model": "B",
+   "skala": {
+    "nilai": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "rentang": [
+     {
+      "dari": 1,
+      "sampai": 3,
+      "label": "Rendah",
+      "tingkat": "rendah"
+     },
+     {
+      "dari": 4,
+      "sampai": 7,
+      "label": "Sedang",
+      "tingkat": "sedang"
+     },
+     {
+      "dari": 8,
+      "sampai": 10,
+      "label": "Baik / Tinggi",
+      "tingkat": "tinggi"
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "nama": "General Competency",
+     "bobot": 30.0,
+     "urutan": 1,
+     "groups": [
+      {
+       "nama": "Integritas",
+       "deskripsi": "Tingkat kejujuran dan kepedulian karyawan atas keberhasilan unit /organisasi kerjanya dengan menerapkan SOP, serta komitmen untuk menerapkan prinsip prinsip moral yang ada di dalam pekerjaannya.",
+       "bobot": 3.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Mampu bertindak secara konsisten sesuai standart minimal aturan dan target perusahaan yang berlaku",
+         "urutan": 1,
+         "excel_row": 14,
+         "bobot": null
+        },
+        {
+         "nama": "Berusaha mengaplikasi rumusan corporate value baik kepada diri sendiri, rekan kerja ataupun konsumen",
+         "urutan": 2,
+         "excel_row": 15,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mempertanggungjawabkan kesalahan yang telah dilakukannya",
+         "urutan": 3,
+         "excel_row": 16,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kerja Sama",
+       "deskripsi": "Kemampuan untuk merencanakan dan melakukan pekerjaan bersama dengan orang atau kelompok lain, sekaligus kemampuan untuk menjadi bagian kelompok dalam melaksanakan tugas.",
+       "bobot": 2.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Mampu memberikan feedback (masukan) kepada team kerjanya.",
+         "urutan": 1,
+         "excel_row": 19,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengekspresikan gagasannya secara visioner",
+         "urutan": 2,
+         "excel_row": 20,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan partisipasi aktif dalam kerja team",
+         "urutan": 3,
+         "excel_row": 21,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin silaturahim serta menciptakan hubungan yang baik dengan orang lain di luar kelompoknya",
+         "urutan": 4,
+         "excel_row": 22,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Orientasi Terhadap Rekan Kerja",
+       "deskripsi": "Kemampuan untuk membantu atau melayani Konsumen, baik Konsumen dalam arti sesungguhnya maupun rekan pemakai hasil kerja karyawan.",
+       "bobot": 3.0,
+       "urutan": 3,
+       "indicators": [
+        {
+         "nama": "Mampu memberikan pelayanan yang baik kepada rekan kerja melebihi standart minimal",
+         "urutan": 1,
+         "excel_row": 25,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan keinginan untuk menggali dan mengidentifikasi kebutuhan rekan kerja",
+         "urutan": 2,
+         "excel_row": 26,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan kesungguhan dalam menanggapi pertanyaan atau permintaan rekan kerja",
+         "urutan": 3,
+         "excel_row": 27,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memberikan tanggapan yang relevan dan mudah dimengerti atas permintaan rekan kerja",
+         "urutan": 4,
+         "excel_row": 28,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Orientasi Terhadap Pencapaian Target",
+       "deskripsi": "Tingkat komitmen dan kepercayaan diri pada apa yang dikerjakan dengan menetapkan target yang tinggi baik bagi diri sendiri maupun orang lain atau bawahan yang menimbulkan dorongan untuk selalu meningkatkan usaha serta daya juang dalam menyelesaikannya, terutama di saat berhadapan dengan situasi sulit atau menantang.",
+       "bobot": 3.0,
+       "urutan": 4,
+       "indicators": [
+        {
+         "nama": "Mampu menetapkan target kerjanya secara pribadi.",
+         "urutan": 1,
+         "excel_row": 32,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu berusaha memenuhi target kerja pribadi yang telah ditetapkan",
+         "urutan": 2,
+         "excel_row": 33,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu aktif mencari masukan untuk untuk mengembangkan performa kerja dirinya",
+         "urutan": 3,
+         "excel_row": 34,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memanfaatkan idenya untuk meningkatkan kualitas kerjanya",
+         "urutan": 4,
+         "excel_row": 35,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Inisiatif & Kreatif",
+       "deskripsi": "Kemampuan untuk membuat gagasan-gagasan baru melalui pendekatan dan perspektif baru, serta kemampuan untuk mengkoordinasikannya secara kreatif untuk memperbaiki dan meningkatkan kinerja, serta untuk mengantisipasi masalah yang kemungkinan akan muncul.",
+       "bobot": 4.0,
+       "urutan": 5,
+       "indicators": [
+        {
+         "nama": "Mampu memahami standar kerja yang telah ditentukan oleh perusahaan atau unit kerjanya",
+         "urutan": 1,
+         "excel_row": 38,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan keingintahuan yang tinggi terhadap pekerjaan yang belum dikuasainya",
+         "urutan": 2,
+         "excel_row": 39,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengaplikasikan pengetahuan yang didapat untuk meningkatkan performa kerja",
+         "urutan": 3,
+         "excel_row": 40,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menunjukkan usaha yang konsisten untuk mengatasi masalah yang muncul",
+         "urutan": 4,
+         "excel_row": 41,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Professionalisme",
+       "deskripsi": "Dorongan untuk bekerja dengan penuh tanggung jawab dan untuk memastikan penyelesaian tugas baik secara kualitas maupun kuantitas terutama berhubungan dengan pengaturan kerja, instruksi, informasi, data dan persoalan di tempat kerja.",
+       "bobot": 3.0,
+       "urutan": 6,
+       "indicators": [
+        {
+         "nama": "Mampu menjelaskan tujuan dan target kerja di wilayah kerjanya secara jelas",
+         "urutan": 1,
+         "excel_row": 44,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mempertanggung jawabkan pekerjaan yang menjadi tugasnya",
+         "urutan": 2,
+         "excel_row": 45,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengatasi tugas sulit yang dihadapinya secara efektif",
+         "urutan": 3,
+         "excel_row": 46,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu untuk tidak menyalahkan dan atau mengungkap keburukan rekan kerja kepada kelompok lainnya",
+         "urutan": 4,
+         "excel_row": 47,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Menganalisa",
+       "deskripsi": "Kemampun berfikir analitis-konseptual secara optimal dalam mengatasi isu, tantangan dan peluang yang muncul melalui proses identifikasi masalah, analisa masalah, dan sintesa berdasarkan perspektif yang menyeluruh dan komprehensif.",
+       "bobot": 3.0,
+       "urutan": 7,
+       "indicators": [
+        {
+         "nama": "Mampu mengumpulkan berbagai informasi dari berbagai sumber yang terkait dengan persoalan yang dihadapi",
+         "urutan": 1,
+         "excel_row": 50,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengetahui hubungan antara beberapa bagian atau sebab-akibat suatu masalah secara runtut dan logis",
+         "urutan": 2,
+         "excel_row": 51,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengenali adanya masalah yang berada di tempat kerjanya",
+         "urutan": 3,
+         "excel_row": 52,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu fokus pada hal-hal penting dan kritis dalam pekerjaannya",
+         "urutan": 4,
+         "excel_row": 53,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Berkomunikasi",
+       "deskripsi": "Kemampuan menyampaikan dan menerima pesan dari dan ke orang lain atau kelompok lain secara jelas dan terbuka, verbal maupun non verbal, lisan maupun tulisan, serta mampu meyakinkan pihak lain atas pesan tersebut.",
+       "bobot": 2.0,
+       "urutan": 8,
+       "indicators": [
+        {
+         "nama": "Mampu mempresentasikan kepada kelompok misi dan tujuan bersama secara jelas",
+         "urutan": 1,
+         "excel_row": 56,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu membuat dokumen-dokumen informal untuk menjamin komunikasi internal",
+         "urutan": 2,
+         "excel_row": 57,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu berkonsentrasi dan mendengarkan dengan baik tanpa memotong pembicaraan pihak lain, untuk menghadapi dan menghindari masalah",
+         "urutan": 3,
+         "excel_row": 58,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menggunakan komunikasi non verbal (misalnya: dengan bahasa tubuh, kontak mata, dll) bila diperlukan",
+         "urutan": 4,
+         "excel_row": 59,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Organizational Awareness",
+       "deskripsi": "Kemampuan untuk memahami struktur baik formal maupun informal organisasi, batasan, maupun masalah-masalah dan peluang di dalam organisasi.",
+       "bobot": 2.0,
+       "urutan": 9,
+       "indicators": [
+        {
+         "nama": "Mampu memahami peraturan dasar, khususnya yg berkaitan dengan hak dan kewajibannya sebagai karyawan",
+         "urutan": 1,
+         "excel_row": 61,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjelaskan struktur organisasi disetiap Devisinya",
+         "urutan": 2,
+         "excel_row": 62,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memanfaatkan struktur organisasi untuk mendukung aktivitas kerjanya (misalnya dengan mengetahui alur perintah setiap Devisinya).",
+         "urutan": 3,
+         "excel_row": 63,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memahami SOP (Standart Operating Procedure) terhadap aktivitas pekerjaan yang dilakukannya",
+         "urutan": 4,
+         "excel_row": 64,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Pengelolaan Pekerjaan",
+       "deskripsi": "Kemampuan mengatur, melaksanakan, dan memantau pekerjaan pribadi secara terencana, tertib, serta sesuai prioritas dan instruksi atasan.",
+       "bobot": 3.0,
+       "urutan": 10,
+       "indicators": [
+        {
+         "nama": "Mampu mengatur urutan pekerjaan harian berdasarkan prioritas dan instruksi atasan.",
+         "urutan": 1,
+         "excel_row": 67,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memahami dan melaksanakan rencana kerja sesuai job description.",
+         "urutan": 2,
+         "excel_row": 68,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memantau penyelesaian pekerjaan pribadi agar sesuai jadwal.",
+         "urutan": 3,
+         "excel_row": 69,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu melaporkan progres dan kendala pekerjaan kepada atasan secara tepat waktu.",
+         "urutan": 4,
+         "excel_row": 70,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Kemampuan Interpersonal",
+       "deskripsi": "Kemampuan berinteraksi dengan orang atau kelompok kerja secara baik dan terbuka, memahami berbagai perbedaan yang ada, mampu mengelola dan menyelesaikan konflik yang timbul.",
+       "bobot": 2.0,
+       "urutan": 11,
+       "indicators": [
+        {
+         "nama": "Mampu mengenal baik emosi maupun isi yang disampaikan orang lain dengan baik",
+         "urutan": 1,
+         "excel_row": 73,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin kerjasama formal di lingkungan kerjanya untuk membantu terlaksananya aktivitas.",
+         "urutan": 2,
+         "excel_row": 74,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menjalin kerjasama formal di lingkungan kerjanya untuk menciptakan suatu peluang yang lebih baik",
+         "urutan": 3,
+         "excel_row": 75,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "umum"
+    },
+    {
+     "nama": "Teknikal Skill",
+     "bobot": 15.0,
+     "urutan": 2,
+     "groups": [
+      {
+       "nama": "Penguasaan Proses Dcu",
+       "deskripsi": "Kemampuan memahami alur kerja dan melaksanakan aktivitas operasional DCU Tunggul sesuai instruksi kerja, standar mutu, dan SOP perusahaan.",
+       "bobot": 2.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Mampu memahami alur proses dan fungsi pekerjaan pada area DCU Tunggul.",
+         "urutan": 1,
+         "excel_row": 79,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu melaksanakan tahapan pekerjaan sesuai instruksi kerja dan SOP yang berlaku.",
+         "urutan": 2,
+         "excel_row": 80,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Administrasi & Pelaporan Operasional",
+       "deskripsi": "Kemampuan melakukan pencatatan, pemeriksaan, pengolahan, dan pelaporan data kegiatan operasional DCU secara akurat, lengkap, dan tepat waktu.",
+       "bobot": 10.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Mampu mengisi catatan atau form kegiatan operasional DCU dengan lengkap dan benar.",
+         "urutan": 1,
+         "excel_row": 82,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memeriksa kesesuaian data atau dokumen sebelum diserahkan kepada atasan.",
+         "urutan": 2,
+         "excel_row": 83,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu memperbarui data kegiatan atau hasil pekerjaan sesuai kondisi aktual.",
+         "urutan": 3,
+         "excel_row": 84,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menyusun dan menyampaikan laporan pekerjaan secara sistematis dan tepat waktu.",
+         "urutan": 4,
+         "excel_row": 85,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu menelusuri serta mengklarifikasi ketidaksesuaian data atau informasi pekerjaan.",
+         "urutan": 5,
+         "excel_row": 86,
+         "bobot": null
+        },
+        {
+         "nama": "Mampu mengarsipkan dokumen dan catatan operasional agar mudah ditemukan kembali.",
+         "urutan": 6,
+         "excel_row": 87,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Mutu, Peralatan & K3",
+       "deskripsi": "Kemampuan menjaga mutu hasil pekerjaan, menggunakan peralatan kerja dengan benar, serta menerapkan keselamatan dan kebersihan area kerja.",
+       "bobot": 3.0,
+       "urutan": 3,
+       "indicators": [
+        {
+         "nama": "Mampu menggunakan dan menjaga peralatan kerja sesuai fungsi, instruksi penggunaan, serta ketentuan keselamatan.",
+         "urutan": 1,
+         "excel_row": 89,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "khusus"
+    },
+    {
+     "nama": "Disiplin",
+     "bobot": 15.0,
+     "urutan": 3,
+     "groups": [
+      {
+       "nama": "Kedisiplinan",
+       "deskripsi": "Tingkat Kedisiplinan untuk semua SDM yang bekerja demi keamanan dan Kenyamanan bersama",
+       "bobot": 15.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Kehadiran ( Ijin, sakit, mangkir, keterlambatan)",
+         "urutan": 1,
+         "excel_row": 94,
+         "bobot": null
+        },
+        {
+         "nama": "Kebersihan diri, Kerapihan Ruangan Kerja",
+         "urutan": 2,
+         "excel_row": 95,
+         "bobot": null
+        },
+        {
+         "nama": "Seragam / Penampilan",
+         "urutan": 3,
+         "excel_row": 96,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "umum"
+    },
+    {
+     "nama": "Jobdesk",
+     "bobot": 40.0,
+     "urutan": 4,
+     "groups": [
+      {
+       "nama": "Hasil Kerja",
+       "deskripsi": "Kemampuan melaksanakan tugas operasional DCU Tunggul secara tepat, konsisten, dan sesuai standar perusahaan.",
+       "bobot": 30.0,
+       "urutan": 1,
+       "indicators": [
+        {
+         "nama": "Melaksanakan aktivitas operasional DCU Tunggul sesuai pembagian tugas dan instruksi atasan.",
+         "urutan": 1,
+         "excel_row": 101,
+         "bobot": null
+        },
+        {
+         "nama": "Memastikan hasil pekerjaan sesuai standar mutu dan kriteria yang telah ditetapkan.",
+         "urutan": 2,
+         "excel_row": 102,
+         "bobot": null
+        },
+        {
+         "nama": "Melakukan pemeriksaan terhadap proses atau hasil kerja serta melaporkan ketidaksesuaian yang ditemukan.",
+         "urutan": 3,
+         "excel_row": 103,
+         "bobot": null
+        },
+        {
+         "nama": "Menjaga kebersihan, kerapian, dan kondisi area kerja sesuai ketentuan 5R.",
+         "urutan": 4,
+         "excel_row": 104,
+         "bobot": null
+        },
+        {
+         "nama": "Menjaga dan menggunakan peralatan serta perlengkapan kerja secara benar dan bertanggung jawab.",
+         "urutan": 5,
+         "excel_row": 105,
+         "bobot": null
+        }
+       ]
+      },
+      {
+       "nama": "Target Kerja",
+       "deskripsi": "Hasil akhir yang harus dicapai dalam pelaksanaan pekerjaan Staff DCU Tunggul.",
+       "bobot": 10.0,
+       "urutan": 2,
+       "indicators": [
+        {
+         "nama": "Seluruh pekerjaan operasional yang menjadi tanggung jawab diselesaikan sesuai SOP, standar mutu, dan jadwal yang ditentukan.",
+         "urutan": 1,
+         "excel_row": 108,
+         "bobot": null
+        },
+        {
+         "nama": "Pencatatan serta laporan kegiatan operasional disampaikan secara lengkap, akurat, dan tepat waktu.",
+         "urutan": 2,
+         "excel_row": 109,
+         "bobot": null
+        }
+       ]
+      }
+     ],
+     "kategori": "khusus"
+    }
+   ],
+   "sumber_file": "KPI_Support.xlsx",
+   "sumber_sheet": "DCU",
+   "catatan": "Form Staff DCU Tunggul (KPI_Support + dcu.xlsx)."
+  }
+ ],
+ "atasan": [
+  {
+   "id": 89,
+   "nip": "LMG-2025-745",
+   "nama": "EKA NAYLA QAIRANI",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 904,
+   "nip": "LMG-2025-743",
+   "nama": "EKA RAHAYU WULANDARI",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 271,
+   "nip": "LMG-2024-151",
+   "nama": "ENDANG SETIYOWATI",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 1035,
+   "nip": "LMG-2026-994",
+   "nama": "INDAH ZULFIYA",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 790,
+   "nip": "LMG-2025-662",
+   "nama": "LINGGA RACHMATIKA R",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 1034,
+   "nip": "LMG-2026-993",
+   "nama": "SITI MARIFATUL KHOIRIYAH",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 187,
+   "nip": "LMG-2024-229",
+   "nama": "SYAF'ATUN MUAWANAH",
+   "atasan": "LMG-2022-307"
+  },
+  {
+   "id": 20,
+   "nip": "LMG-2018-001",
+   "nama": "DIAN NOVITA ROSIDA",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 58,
+   "nip": "LMG-2022-519",
+   "nama": "ETIKA AINUR ROHMAH",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 117,
+   "nip": "LMG-2023-751",
+   "nama": "RAIHAN RANGGA ANDHIKA P",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 144,
+   "nip": "LMG-2025-151",
+   "nama": "NAJWA PUTRI SALSABILLAH",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 510,
+   "nip": "LMG-2025-453",
+   "nama": "NUR AINNIYAH SHOLIKHAH",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 519,
+   "nip": "LMG-2025-365",
+   "nama": "KHOIRUL ABIDIN",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 677,
+   "nip": "LMG-2025-554",
+   "nama": "RADIT DWI SAPUTRA",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 1016,
+   "nip": "LMG-2026-974",
+   "nama": "MOCH. KUSRONI WIJAYA",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 1064,
+   "nip": "LMG-2026-1026",
+   "nama": "ACHMAD NURASEL F",
+   "atasan": "LMG-2025-238"
+  },
+  {
+   "id": 12,
+   "nip": "LMG-2016-020",
+   "nama": "SURAT",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 94,
+   "nip": "LMG-2024-863",
+   "nama": "YOFI ANDREYAN MAULANA",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 102,
+   "nip": "LMG-2024-881",
+   "nama": "ANDREAN FELANI",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 103,
+   "nip": "LMG-2024-902",
+   "nama": "NUR ARROFATUL FITRIYAH",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 112,
+   "nip": "LMG-2025-272",
+   "nama": "RISKA OKTAVIANA",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 453,
+   "nip": "LMG-2025-140",
+   "nama": "CINDY ARISTA W",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 504,
+   "nip": "LMG-2025-383",
+   "nama": "Pramono",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 905,
+   "nip": "LMG-2025-851",
+   "nama": "Bagus Setyono",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 990,
+   "nip": "LMG-2026-947",
+   "nama": "Rizki Sumantri",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 991,
+   "nip": "LMG-2026-949",
+   "nama": "Wahyu Tri Afriyan",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 992,
+   "nip": "LMG-2026-950",
+   "nama": "PERMONO OKKY",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 1006,
+   "nip": "LMG-2026-964",
+   "nama": "FITRAH MAULANA ALIF KRISNANDA",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 1105,
+   "nip": "LMG-2026-1065",
+   "nama": "AHMAD ZAZULI YAHYA",
+   "atasan": "LMG-2024-321"
+  },
+  {
+   "id": 157,
+   "nip": "LMG-2024-874",
+   "nama": "AHMAD SURURI",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 158,
+   "nip": "LMG-2024-1050",
+   "nama": "SUWARI",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 159,
+   "nip": "LMG-2024-1039",
+   "nama": "SUHAR",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 160,
+   "nip": "LMG-2024-232",
+   "nama": "SUKAMTO",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 162,
+   "nip": "LMG-2024-277",
+   "nama": "UJENG NOVIANA",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 163,
+   "nip": "LMG-2024-309",
+   "nama": "SITI JAMIL RATNAWATI",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 613,
+   "nip": "LMG-2025-370",
+   "nama": "HAJAR SUNTORO",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 876,
+   "nip": "LMG-2025-297",
+   "nama": "MOCHAMAD ABDUL WAKID",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 1038,
+   "nip": "LMG-2026-997",
+   "nama": "LABIB NASIRUDIN",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 1063,
+   "nip": "LMG-2026-1024",
+   "nama": "ALIF ARYA FEBRIANTO",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 1073,
+   "nip": "LMG-2026-1035",
+   "nama": "FERRY ARDIAN MAULANA PUTRA",
+   "atasan": "LMG-2026-1050"
+  },
+  {
+   "id": 100,
+   "nip": "LMG-2025-238",
+   "nama": "DANY WAHYU HUDISMAWAN",
+   "atasan": "PIN:897"
+  },
+  {
+   "id": 104,
+   "nip": "LMG-2024-1003",
+   "nama": "SAFRIDAHANI",
+   "atasan": "PIN:897"
+  },
+  {
+   "id": 682,
+   "nip": "LMG-2025-454",
+   "nama": "EMY",
+   "atasan": "PIN:897"
+  },
+  {
+   "id": 1044,
+   "nip": "LMG-2026-1005",
+   "nama": "THARIQ",
+   "atasan": "PIN:897"
+  }
+ ],
+ "jabatan": [
+  {
+   "id": 1044,
+   "nip": "LMG-2026-1005",
+   "nama": "THARIQ",
+   "set": {
+    "job_title": "DCU Staff",
+    "job_level": "DCU Staff"
+   }
+  },
+  {
+   "id": 63,
+   "nip": "LMG-2022-307",
+   "nama": "PUPUT INDRAWATI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 174,
+   "nip": "LMG-2024-947",
+   "nama": "RAHMATUS SIAMI ZULFIA",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 81,
+   "nip": "LMG-2025-746",
+   "nama": "ANAS SOFI QONIT TATILAH",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 89,
+   "nip": "LMG-2025-745",
+   "nama": "EKA NAYLA QAIRANI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 128,
+   "nip": "LMG-2025-738",
+   "nama": "RIA SETYO WATI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 132,
+   "nip": "LMG-2023-772",
+   "nama": "ANISA INDAH PERMATA S",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 164,
+   "nip": "LMG-2023-530",
+   "nama": "SUTIKA",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 175,
+   "nip": "LMG-2024-1009",
+   "nama": "NURUL ALFIYAH",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 187,
+   "nip": "LMG-2024-229",
+   "nama": "SYAF'ATUN MUAWANAH",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 271,
+   "nip": "LMG-2024-151",
+   "nama": "ENDANG SETIYOWATI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 456,
+   "nip": "LMG-2025-169",
+   "nama": "WANDA LEVIA AGUSTINA",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 790,
+   "nip": "LMG-2025-662",
+   "nama": "LINGGA RACHMATIKA R",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 904,
+   "nip": "LMG-2025-743",
+   "nama": "EKA RAHAYU WULANDARI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 1034,
+   "nip": "LMG-2026-993",
+   "nama": "SITI MARIFATUL KHOIRIYAH",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 1035,
+   "nip": "LMG-2026-994",
+   "nama": "INDAH ZULFIYA",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  },
+  {
+   "id": 1036,
+   "nip": "LMG-2026-995",
+   "nama": "DIANA EKA SETIAWATI",
+   "set": {
+    "bagian": "Final Grading"
+   }
+  }
+ ],
+ "template": [
+  {
+   "id": 157,
+   "nip": "LMG-2024-874",
+   "nama": "AHMAD SURURI",
+   "kode": "operator-sanitasi"
+  },
+  {
+   "id": 1044,
+   "nip": "LMG-2026-1005",
+   "nama": "THARIQ",
+   "kode": "dcu-staff"
+  }
+ ],
+ "catatan_form": "Form TL (level Team Leader) dan Checker dipasang lewat aturan di seeder; Thariq memakai form DCU Staff dari KPI_Support + dcu.xlsx."
+}

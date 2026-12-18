@@ -69,6 +69,9 @@
                     <td>
                         @if($akun)
                             <span class="badge {{ $akun->is_active ? 'badge-success' : 'badge-danger' }}">Akun: {{ $akun->username }} ({{ $akun->role }}, {{ $akun->is_active ? 'aktif' : 'nonaktif' }})</span>
+                            @if($akun->canReviewKpi())
+                                <span class="badge badge-success">Penilai</span>
+                            @endif
                         @else
                             <span class="badge badge-warning">Belum punya akun</span>
                         @endif
@@ -77,10 +80,15 @@
                         <div class="flex flex-wrap gap-2">
                             @if(!$akun)
                                 <form method="POST" action="{{ route('kpi.akun.buat', $employee) }}">@csrf<button class="pbtn pbtn-primary pbtn-sm">Buat Akun</button></form>
-                                @if($availableAccounts->isNotEmpty())
-                                    <form method="POST" action="{{ route('kpi.akun.tautkan', $employee) }}" class="flex gap-1">@csrf<select name="auth_user_id" required class="min-w-[180px]"><option value="">Pilih akun</option>@foreach($availableAccounts as $existing)<option value="{{ $existing->id }}">{{ $existing->name }} ({{ $existing->username }}, {{ $existing->role }})</option>@endforeach</select><button class="pbtn pbtn-secondary pbtn-sm">Tautkan</button></form>
-                                @endif
-                            @elseif($akun->role === 'penilai')
+                            @endif
+                            @if((!$akun || $akun->role === 'penilai') && $availableAccounts->isNotEmpty())
+                                <form method="POST" action="{{ route('kpi.akun.tautkan', $employee) }}" class="flex gap-1" @if($akun) onsubmit="return confirm('Gunakan akun jabatan ini dan nonaktifkan akun penilai lama?')" @endif>
+                                    @csrf
+                                    <select name="auth_user_id" required class="min-w-[180px]"><option value="">Pilih akun jabatan</option>@foreach($availableAccounts as $existing)<option value="{{ $existing->id }}">{{ $existing->name }} ({{ $existing->username }}, {{ $existing->role }})</option>@endforeach</select>
+                                    <button class="pbtn pbtn-secondary pbtn-sm">{{ $akun ? 'Gabungkan akun' : 'Pakai akun ini' }}</button>
+                                </form>
+                            @endif
+                            @if($akun && $akun->role === 'penilai')
                                 <form method="POST" action="{{ route('kpi.akun.reset', $akun) }}" onsubmit="return confirm('Reset password akun ini menjadi waj123?')">@csrf<button class="pbtn pbtn-secondary pbtn-sm">Reset Password</button></form>
                                 <form method="POST" action="{{ route('kpi.akun.toggle', $akun) }}">@csrf @method('PATCH')<button class="pbtn pbtn-secondary pbtn-sm" onclick="return confirm('{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }} akun ini?')">{{ $akun->is_active ? 'Nonaktifkan' : 'Aktifkan' }}</button></form>
                             @endif

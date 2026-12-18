@@ -183,6 +183,7 @@
                     <option value="payroll">Payroll</option>
                     <option value="ga">GA</option>
                     <option value="penilai">Penilai</option>
+                    <option value="vp">Vice President</option>
                 </select>
             </div>
             <div class="flex gap-3 justify-end">
@@ -222,6 +223,7 @@
                     <option value="payroll">Payroll</option>
                     <option value="ga">GA</option>
                     <option value="penilai">Penilai</option>
+                    <option value="vp">Vice President</option>
                 </select>
             </div>
             <div class="flex gap-3 justify-end">

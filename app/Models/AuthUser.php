@@ -17,6 +17,7 @@ class AuthUser extends Authenticatable
         'username',
         'password',
         'role',
+        'can_review_kpi',
         'is_active',
         'karyawan_id',
     ];
@@ -28,8 +29,14 @@ class AuthUser extends Authenticatable
     protected $casts = [
         'password' => 'hashed',
         'is_active' => 'boolean',
+        'can_review_kpi' => 'boolean',
         'last_login_at' => 'datetime',
     ];
+
+    public function canReviewKpi(): bool
+    {
+        return $this->role === 'penilai' || $this->can_review_kpi;
+    }
 
     public function karyawan(): BelongsTo
     {

@@ -131,7 +131,11 @@
                                     'submitted' => 'badge-info',
                                     default => 'inline-flex px-2 py-0.5 rounded-full bg-[#F8FAFC] text-[#567C8D] text-[10px] font-medium',
                                 };
-                                $readOnly = $dapatKelola || in_array($statusKey, ['submitted', 'final'], true);
+                                $penilaiLangsung = $bisaMenilaiBawahan
+                                    && (($akunKaryawanId !== null && (int) $employee->atasan_id === (int) $akunKaryawanId)
+                                        || (int) $employee->atasan_auth_id === (int) $akunId);
+                                $readOnly = ($dapatKelola && ! $penilaiLangsung)
+                                    || in_array($statusKey, ['submitted', 'final'], true);
                                 $aksi = $readOnly ? 'Lihat' : match($statusKey) {
                                     'draft' => 'Lanjutkan',
                                     'returned' => 'Revisi',

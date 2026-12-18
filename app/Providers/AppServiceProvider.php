@@ -44,7 +44,7 @@ class AppServiceProvider extends ServiceProvider
                 return true;
             }
 
-            if ($akun->role !== 'penilai') {
+            if (! $akun->canReviewKpi()) {
                 return false;
             }
 

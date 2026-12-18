@@ -132,6 +132,9 @@ class KpiController extends Controller
             'filters' => $filters,
             'dapatKelola' => $dapatKelola,
             'semuaKaryawan' => $semuaKaryawan,
+            'bisaMenilaiBawahan' => $akun->canReviewKpi(),
+            'akunKaryawanId' => $akun->karyawan_id,
+            'akunId' => $akun->getKey(),
         ]);
     }
 
@@ -140,13 +143,10 @@ class KpiController extends Controller
         /** @var AuthUser $akun */
         $akun = Auth::guard('admin')->user();
         $dapatKelola = $akun->can('kpi.kelola');
+        $penilaiLangsung = $akun->canReviewKpi() && $this->bawahanLangsung($akun, $karyawan);
 
-        if (! $dapatKelola) {
-            abort_unless(
-                $this->bawahanLangsung($akun, $karyawan),
-                403,
-                'Anda tidak berhak mengakses penilaian karyawan ini.'
-            );
+        if (! $dapatKelola && ! $penilaiLangsung) {
+            abort(403, 'Anda tidak berhak mengakses penilaian karyawan ini.');
         }
 
         $assessment = KpiAssessment::query()
@@ -155,7 +155,7 @@ class KpiController extends Controller
             ->with($this->relasiPenilaian())
             ->first();
 
-        $bolehMengisi = ! $dapatKelola
+        $bolehMengisi = $penilaiLangsung
             && (! $assessment || in_array($assessment->status, ['draft', 'returned'], true));
 
         if ($bolehMengisi && ! KpiAssessmentPolicy::canEditInPeriod($period->status, $assessment?->status)) {
@@ -227,7 +227,7 @@ class KpiController extends Controller
                 fn ($indicator) => ($scores->get($indicator->getKey())?->nilai ?? null) !== null
             )->count()
             : 0;
-        $readOnly = $dapatKelola || $sudahDikirim;
+        $readOnly = ! $bolehMengisi || $sudahDikirim;
 
         return view('kpi.nilai', [
             'title' => 'Penilaian KPI',
@@ -240,6 +240,7 @@ class KpiController extends Controller
             'labelSkala' => $template?->skala['label'] ?? [],
             'readOnly' => $readOnly,
             'dapatKelola' => $dapatKelola,
+            'penilaiLangsung' => $penilaiLangsung,
             'jumlahIndikator' => $jumlahIndikator,
             'jumlahTerisi' => $jumlahTerisi,
             'skorAkhir' => $skorAkhir,
@@ -316,6 +317,8 @@ class KpiController extends Controller
                 'u.pin',
                 'u.job_title',
                 'u.bagian',
+                'u.atasan_id',
+                'u.atasan_auth_id',
                 'u.kpi_template_id as assigned_template_id',
                 'ka.id as assessment_id',
                 'ka.status as status_assessment',
@@ -369,7 +372,7 @@ class KpiController extends Controller
         /** @var AuthUser $akun */
         $akun = Auth::guard('admin')->user();
         abort_unless(
-            ! $akun->can('kpi.kelola') && $this->bawahanLangsung($akun, $karyawan),
+            $akun->canReviewKpi() && $this->bawahanLangsung($akun, $karyawan),
             403,
             'Hanya penilai langsung yang dapat mengubah penilaian ini.'
         );

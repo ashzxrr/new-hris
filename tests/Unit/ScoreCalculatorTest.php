@@ -35,12 +35,12 @@ class ScoreCalculatorTest extends TestCase
     {
         $calculator = new ScoreCalculator();
 
-        $allFive = $calculator->hitung($this->assessment('A', 5, [5, 5, 5, 5]));
-        $allOne = $calculator->hitung($this->assessment('A', 5, [1, 1, 1, 1]));
+        $allTen = $calculator->hitung($this->assessment('A', 10, [10, 10, 10, 10]));
+        $allOne = $calculator->hitung($this->assessment('A', 10, [1, 1, 1, 1]));
 
-        $this->assertSame(100.0, $allFive['skor_akhir']);
-        $this->assertSame(20.0, $allOne['skor_akhir']);
-        $this->assertSame('Baik Sekali', $allFive['predikat']);
+        $this->assertSame(100.0, $allTen['skor_akhir']);
+        $this->assertSame(10.0, $allOne['skor_akhir']);
+        $this->assertSame('Baik Sekali', $allTen['predikat']);
     }
 
     public function test_partial_scores_are_not_complete(): void
